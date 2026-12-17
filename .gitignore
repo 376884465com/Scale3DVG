@@ -221,3 +221,9 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# ScanNet input and generated preprocessing outputs
+data/ScanNet/
+data/posed_images/
+preprocess/scripts/data/scannet_class_based/
+preprocess/scripts/render_views_class_based/aligned_meshes/
