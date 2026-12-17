@@ -8,6 +8,7 @@ The default ScanNet root is `data/ScanNet/`. Set `SCANNET_DATA_DIR` or pass `--s
 
 ```bash
 python preprocess/download-scannet.py --out_dir data/ScanNet --id scene0011_00
+python preprocess/download-scannet.py --out_dir data/ScanNet --label_map
 python preprocess/extract_posed_image.py --scene_id scene0011_00
 printf 'scene0011_00\n' > /tmp/scale3dvg_one_scene.txt
 bash preprocess/scripts/render_views_class_based/render_views.sh --scene-list /tmp/scale3dvg_one_scene.txt
@@ -15,4 +16,4 @@ bash preprocess/scripts/render_views_class_based/render_views.sh --scene-list /t
 
 `extract_posed_image.py` reads `.sens` files from `data/ScanNet/scans/` and writes RGB frames, depth, poses, and intrinsics to `data/posed_images/`. It samples every 20th frame by default. The renderer aligns ScanNet meshes using `data/scans_axis_alignment_matrices.json` and writes five views plus a stitched image under `preprocess/scripts/data/scannet_class_based/`. Generated meshes and images are excluded from version control.
 
-The reproduction setting renders the mesh without semantic ceiling filtering. The optional `--filter_ceiling` flag on `render_multi_views.py` changes that setting and therefore changes the resulting images.
+The reproduction setting filters ceiling faces using ScanNet semantic labels and the `scannetv2-labels.combined.tsv` label map. The renderer requires both files and reports an error when either is missing. The optional `--no_filter_ceiling` flag on `render_multi_views.py` changes the resulting images.

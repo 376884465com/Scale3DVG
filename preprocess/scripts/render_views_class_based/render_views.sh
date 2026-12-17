@@ -39,7 +39,7 @@ output_dir="$project_dir/preprocess/scripts/data/scannet_class_based"
     --output_dir "$aligned_dir" \
     --alignment_file "$alignment_file"
 
-"$python_bin" "$render_dir/render_multi_views.py" \
+SCANNET_DATA_DIR="$scannet_root" SCANNET_SCANS_DIR="$scans_dir" "$python_bin" "$render_dir/render_multi_views.py" \
     --mesh_dir "$aligned_dir" \
     --scene_list "$scene_list" \
     --output_dir "$output_dir" \

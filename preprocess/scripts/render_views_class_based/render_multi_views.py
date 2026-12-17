@@ -1,7 +1,7 @@
 """
 Render five mesh views (top, left, right, up, down) using PyTorch3D.
 
-The default reproduction setting does not apply semantic ceiling filtering.
+The reproduction setting removes faces labeled as ceiling in ScanNet.
 Run render_views.sh from the project root to align meshes and render views.
 """
 
@@ -47,7 +47,7 @@ else:
     # Fall back to the original ID when the mapping is unavailable.
     _NYU40_CEILING_ID = _RAW_CEILING_ID
 
-SCANNET_CEILING_LABEL = _RAW_CEILING_ID
+SCANNET_CEILING_LABEL = _NYU40_CEILING_ID
 # --------------------------------------------------------
 
 # Search the configured ScanNet scans directory for semantic labels.
@@ -55,7 +55,7 @@ SCANNET_SCANS_DIRS = [
     os.environ.get('SCANNET_SCANS_DIR', os.path.join(
         str(_SCANNET_ROOT), 'scans')),
 ]
-FILTER_CEILING = False  # The published experiment views were rendered without labels.
+FILTER_CEILING = True
 
 def _find_labels_ply(scene_id, mesh_file):
     """Find labels ply."""
@@ -144,6 +144,8 @@ def render_scene_views_mesh(
         return None
 
     vertex_labels = load_vertex_labels_from_labels_ply(mesh_file) if FILTER_CEILING else None
+    if FILTER_CEILING and vertex_labels is None:
+        raise FileNotFoundError(f'ScanNet semantic labels are required for {scene_id}')
 
     vertices, colors, faces = load_mesh_data_for_renderer(mesh_file)
 
@@ -282,6 +284,7 @@ def render_all_scenes(
 
     success_count = 0
     skipped_count = 0
+    failed_count = 0
 
     for i, scene_id in enumerate(scene_ids):
 
@@ -313,6 +316,7 @@ def render_all_scenes(
             if output_paths:
                 success_count += 1
         except Exception as e:
+            failed_count += 1
             print(f"Error processing {scene_id}: {e}")
             import traceback
             traceback.print_exc()
@@ -322,6 +326,8 @@ def render_all_scenes(
     if skipped_count > 0:
         print(f"Skipped {skipped_count} already completed scenes (incremental run).")
     print(f"Output saved to: {output_dir}")
+    if failed_count:
+        raise RuntimeError(f'Failed to render {failed_count} scene(s)')
 
 if __name__ == '__main__':
     parser = argparse.ArgumentParser(
@@ -332,15 +338,8 @@ Examples:
   # Render aligned meshes with the default paths.
   python render_multi_views.py
 
-  # Render raw meshes with an axis alignment matrix.
-  python render_multi_views.py --mesh_dir ./original_meshes \\
-                               --output_dir ../data/scannet_class_based \\
-                               --alignment_file ../../../data/scans_axis_alignment_matrices.json \\
-
   # Render three scenes for a quick check.
-  python render_multi_views.py --mesh_dir ./aligned_meshes \\
-                               --output_dir ../data/scannet_class_based \\
-                               --max_scenes 3
+  python render_multi_views.py --max_scenes 3
         """
     )
 
@@ -362,10 +361,8 @@ Examples:
                         help="Output image size (default: 1024)")
     parser.add_argument('--max_scenes', type=int, default=None,
                         help="Maximum number of scenes to process (for testing)")
-    parser.add_argument('--filter_ceiling', action='store_true',
-                        help='Enable optional ScanNet semantic ceiling filtering')
-    parser.add_argument('--use_nyu40_ceiling_id', action='store_true',
-                        help='Use TSV-mapped ceiling ID 22 instead of raw ID 41 (with --filter_ceiling)')
+    parser.add_argument('--no_filter_ceiling', action='store_true',
+                        help='Disable semantic ceiling filtering (changes the reproduced views)')
 
     # Device.
     parser.add_argument('--device', type=str, default='cuda',
@@ -376,9 +373,9 @@ Examples:
                         help="Disable resume mode (process all scenes from scratch)")
 
     args = parser.parse_args()
-    FILTER_CEILING = args.filter_ceiling
-    if args.use_nyu40_ceiling_id:
-        SCANNET_CEILING_LABEL = _NYU40_CEILING_ID
+    FILTER_CEILING = not args.no_filter_ceiling
+    if FILTER_CEILING and not os.path.isfile(_TSV_PATH):
+        parser.error(f'ScanNet label map not found: {_TSV_PATH}; download it with --label_map')
 
     # Load an alignment matrix only when requested.
     alignment_file = None
