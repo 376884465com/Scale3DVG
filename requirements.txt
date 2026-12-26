@@ -1,0 +1,15 @@
+# Reference environment: Python 3.11.17.
+# Install torch, torchvision, and pytorch3d separately for your CUDA version.
+accelerate==1.15.0
+imageio==2.38.1
+numpy==2.4.6
+open3d==0.20.0
+openai==3.31.0
+opencv-python==5.0.0.93
+pillow==12.3.0
+plyfile==1.1.5
+POT==0.9.7.post1
+qwen-vl-utils==0.0.14
+scipy==1.17.1
+tqdm==4.70.1
+transformers==5.15.0
