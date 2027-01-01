@@ -1,0 +1,5797 @@
+[
+  {
+    "query_idx": 0,
+    "scene_id": "scene0645_00",
+    "original_query": "This lamp is on a table between the beds.",
+    "object_id": "33",
+    "Before_parsed_object_name": "lamp",
+    "easy_or_hard": "hard",
+    "dep_or_indep": "indep",
+    "step1_parsing": {
+      "target_class": "lamp",
+      "attributes": [],
+      "conditions": [
+        "it's on a table",
+        "the table is between the beds"
+      ],
+      "scene_feature": "The scene contains a lamp on a table positioned between beds.",
+      "visual_query": [
+        "An image of a lamp on a table between the beds"
+      ]
+    },
+    "parse_method": "api",
+    "confidence": 0.95
+  },
+  {
+    "query_idx": 1,
+    "scene_id": "scene0351_00",
+    "original_query": "It's the chair by itself, not near the desk.",
+    "object_id": "0",
+    "Before_parsed_object_name": "chair",
+    "easy_or_hard": "hard",
+    "dep_or_indep": "indep",
+    "step1_parsing": {
+      "target_class": "chair",
+      "attributes": [],
+      "conditions": [
+        "it's by itself",
+        "it's not near the desk"
+      ],
+      "scene_feature": "The scene contains a chair and a desk.",
+      "visual_query": [
+        "An image of a chair by itself not near the desk"
+      ]
+    },
+    "parse_method": "api",
+    "confidence": 0.95
+  },
+  {
+    "query_idx": 2,
+    "scene_id": "scene0565_00",
+    "original_query": "pick the grey chair next to the green one.",
+    "object_id": "0",
+    "Before_parsed_object_name": "chair",
+    "easy_or_hard": "hard",
+    "dep_or_indep": "indep",
+    "step1_parsing": {
+      "target_class": "grey chair",
+      "attributes": [
+        "it's grey"
+      ],
+      "conditions": [
+        "it's next to the green chair"
+      ],
+      "scene_feature": "The scene contains a grey chair positioned next to a green chair.",
+      "visual_query": [
+        "An image of a grey chair next to a green chair"
+      ]
+    },
+    "parse_method": "api",
+    "confidence": 0.95
+  },
+  {
+    "query_idx": 3,
+    "scene_id": "scene0648_00",
+    "original_query": "The black shelf up above the bed, with three vases on it",
+    "object_id": "23",
+    "Before_parsed_object_name": "shelf",
+    "easy_or_hard": "hard",
+    "dep_or_indep": "indep",
+    "step1_parsing": {
+      "target_class": "black shelf",
+      "attributes": [
+        "it's black"
+      ],
+      "conditions": [
+        "it's up above the bed",
+        "it has three vases on it"
+      ],
+      "scene_feature": "The scene contains a bed with a black shelf positioned above it.",
+      "visual_query": [
+        "An image of a black shelf above the bed with three vases on it"
+      ]
+    },
+    "parse_method": "api",
+    "confidence": 0.95
+  },
+  {
+    "query_idx": 4,
+    "scene_id": "scene0645_00",
+    "original_query": "The armchair that is right in the corner",
+    "object_id": "23",
+    "Before_parsed_object_name": "armchair",
+    "easy_or_hard": "easy",
+    "dep_or_indep": "dep",
+    "step1_parsing": {
+      "target_class": "armchair",
+      "attributes": [],
+      "conditions": [
+        "it's right in the corner"
+      ],
+      "scene_feature": "The scene contains an armchair positioned in the corner.",
+      "visual_query": [
+        "An image of an armchair right in the corner"
+      ]
+    },
+    "parse_method": "api",
+    "confidence": 0.95
+  },
+  {
+    "query_idx": 5,
+    "scene_id": "scene0598_00",
+    "original_query": "two chairs back to the camera, tucked under the white desk with two monitors, select the one on the right",
+    "object_id": "7",
+    "Before_parsed_object_name": "chair",
+    "easy_or_hard": "hard",
+    "dep_or_indep": "dep",
+    "step1_parsing": {
+      "target_class": "chairs",
+      "attributes": [
+        "they are back to the camera",
+        "they are tucked under the desk"
+      ],
+      "conditions": [
+        "they are under a white desk with two monitors",
+        "select the one on the right"
+      ],
+      "scene_feature": "The scene contains two chairs tucked under a white desk with two monitors.",
+      "visual_query": [
+        "An image of two chairs back to the camera tucked under a white desk with two monitors, with the one on the right"
+      ]
+    },
+    "parse_method": "api",
+    "confidence": 0.95
+  },
+  {
+    "query_idx": 6,
+    "scene_id": "scene0169_00",
+    "original_query": "When facing the row of grey chairs, the window that is over the chairs on the left.",
+    "object_id": "28",
+    "Before_parsed_object_name": "window",
+    "easy_or_hard": "easy",
+    "dep_or_indep": "dep",
+    "step1_parsing": {
+      "target_class": "window",
+      "attributes": [],
+      "conditions": [
+        "it's over the chairs on the left when facing the row of grey chairs"
+      ],
+      "scene_feature": "The scene contains a row of grey chairs and a window.",
+      "visual_query": [
+        "An image of a window over the left chairs when facing the row of grey chairs"
+      ]
+    },
+    "parse_method": "api",
+    "confidence": 0.95
+  },
+  {
+    "query_idx": 7,
+    "scene_id": "scene0187_00",
+    "original_query": "the smallest table, its has no chairs under/next to it",
+    "object_id": "6",
+    "Before_parsed_object_name": "table",
+    "easy_or_hard": "hard",
+    "dep_or_indep": "indep",
+    "step1_parsing": {
+      "target_class": "smallest table",
+      "attributes": [
+        "it's the smallest"
+      ],
+      "conditions": [
+        "it has no chairs under it",
+        "it has no chairs next to it"
+      ],
+      "scene_feature": "The scene contains a table with no chairs under or next to it.",
+      "visual_query": [
+        "An image of the smallest table with no chairs under or next to it"
+      ]
+    },
+    "parse_method": "api",
+    "confidence": 0.95
+  },
+  {
+    "query_idx": 8,
+    "scene_id": "scene0643_00",
+    "original_query": "the tall shelf behind the door",
+    "object_id": "38",
+    "Before_parsed_object_name": "shelf",
+    "easy_or_hard": "hard",
+    "dep_or_indep": "dep",
+    "step1_parsing": {
+      "target_class": "tall shelf",
+      "attributes": [
+        "it's tall"
+      ],
+      "conditions": [
+        "it's behind the door"
+      ],
+      "scene_feature": "The scene contains a tall shelf positioned behind a door.",
+      "visual_query": [
+        "An image of a tall shelf behind the door"
+      ]
+    },
+    "parse_method": "api",
+    "confidence": 0.95
+  },
+  {
+    "query_idx": 9,
+    "scene_id": "scene0086_00",
+    "original_query": "the rail on the wall, under the toilet paper holder",
+    "object_id": "15",
+    "Before_parsed_object_name": "rail",
+    "easy_or_hard": "easy",
+    "dep_or_indep": "indep",
+    "step1_parsing": {
+      "target_class": "rail",
+      "attributes": [],
+      "conditions": [
+        "it's on the wall",
+        "it's under the toilet paper holder"
+      ],
+      "scene_feature": "The scene contains a rail on the wall under a toilet paper holder.",
+      "visual_query": [
+        "An image of a rail on the wall under the toilet paper holder"
+      ]
+    },
+    "parse_method": "api",
+    "confidence": 0.95
+  },
+  {
+    "query_idx": 10,
+    "scene_id": "scene0591_00",
+    "original_query": "The pillow is yellow and standing upright on the couch, not laying down",
+    "object_id": "16",
+    "Before_parsed_object_name": "pillow",
+    "easy_or_hard": "easy",
+    "dep_or_indep": "indep",
+    "step1_parsing": {
+      "target_class": "yellow pillow",
+      "attributes": [
+        "it's yellow",
+        "it's standing upright"
+      ],
+      "conditions": [
+        "it's on the couch",
+        "it's not laying down"
+      ],
+      "scene_feature": "The scene contains a yellow pillow standing upright on a couch.",
+      "visual_query": [
+        "An image of a yellow pillow standing upright on the couch"
+      ]
+    },
+    "parse_method": "api",
+    "confidence": 0.95
+  },
+  {
+    "query_idx": 11,
+    "scene_id": "scene0307_00",
+    "original_query": "select the sink further from the washer",
+    "object_id": "5",
+    "Before_parsed_object_name": "sink",
+    "easy_or_hard": "easy",
+    "dep_or_indep": "indep",
+    "step1_parsing": {
+      "target_class": "sink",
+      "attributes": [],
+      "conditions": [
+        "it's further from the washer"
+      ],
+      "scene_feature": "The scene contains a sink and a washer.",
+      "visual_query": [
+        "An image of a sink further from the washer"
+      ]
+    },
+    "parse_method": "api",
+    "confidence": 0.95
+  },
+  {
+    "query_idx": 12,
+    "scene_id": "scene0686_00",
+    "original_query": "The toilet in the right stall.",
+    "object_id": "23",
+    "Before_parsed_object_name": "toilet",
+    "easy_or_hard": "easy",
+    "dep_or_indep": "dep",
+    "step1_parsing": {
+      "target_class": "toilet",
+      "attributes": [],
+      "conditions": [
+        "it's in the right stall"
+      ],
+      "scene_feature": "The scene contains a toilet located in the right stall.",
+      "visual_query": [
+        "An image of a toilet in the right stall"
+      ]
+    },
+    "parse_method": "api",
+    "confidence": 0.95
+  },
+  {
+    "query_idx": 13,
+    "scene_id": "scene0629_00",
+    "original_query": "This cabinet is dark and further away from the door.",
+    "object_id": "22",
+    "Before_parsed_object_name": "cabinet",
+    "easy_or_hard": "easy",
+    "dep_or_indep": "indep",
+    "step1_parsing": {
+      "target_class": "dark cabinet",
+      "attributes": [
+        "it's dark"
+      ],
+      "conditions": [
+        "it's further away from the door"
+      ],
+      "scene_feature": "The scene contains a dark cabinet positioned relative to a door.",
+      "visual_query": [
+        "An image of a dark cabinet further away from the door"
+      ]
+    },
+    "parse_method": "api",
+    "confidence": 0.95
+  },
+  {
+    "query_idx": 14,
+    "scene_id": "scene0699_00",
+    "original_query": "Facing the foot of the bed, the pillow on the right.",
+    "object_id": "25",
+    "Before_parsed_object_name": "pillow",
+    "easy_or_hard": "easy",
+    "dep_or_indep": "dep",
+    "step1_parsing": {
+      "target_class": "pillow",
+      "attributes": [],
+      "conditions": [
+        "it's facing the foot of the bed",
+        "it's on the right"
+      ],
+      "scene_feature": "The scene contains a pillow positioned facing the foot of the bed.",
+      "visual_query": [
+        "An image of a pillow on the right facing the foot of the bed"
+      ]
+    },
+    "parse_method": "api",
+    "confidence": 0.95
+  },
+  {
+    "query_idx": 15,
+    "scene_id": "scene0458_00",
+    "original_query": "the toilet paper on the right-hand side of the toilet",
+    "object_id": "4",
+    "Before_parsed_object_name": "toilet paper",
+    "easy_or_hard": "hard",
+    "dep_or_indep": "dep",
+    "step1_parsing": {
+      "target_class": "toilet paper",
+      "attributes": [],
+      "conditions": [
+        "it's on the right-hand side of the toilet"
+      ],
+      "scene_feature": "The scene contains toilet paper positioned on the right-hand side of a toilet.",
+      "visual_query": [
+        "An image of toilet paper on the right-hand side of the toilet"
+      ]
+    },
+    "parse_method": "api",
+    "confidence": 0.95
+  },
+  {
+    "query_idx": 16,
+    "scene_id": "scene0353_00",
+    "original_query": "The shelf directly above the black couch and calendar",
+    "object_id": "7",
+    "Before_parsed_object_name": "shelf",
+    "easy_or_hard": "hard",
+    "dep_or_indep": "indep",
+    "step1_parsing": {
+      "target_class": "shelf",
+      "attributes": [],
+      "conditions": [
+        "it's directly above the black couch",
+        "it's directly above the calendar"
+      ],
+      "scene_feature": "The scene contains a shelf positioned above a black couch and a calendar.",
+      "visual_query": [
+        "An image of a shelf directly above a black couch and calendar"
+      ]
+    },
+    "parse_method": "api",
+    "confidence": 0.95
+  },
+  {
+    "query_idx": 17,
+    "scene_id": "scene0665_00",
+    "original_query": "The round table with the most objects on top of it",
+    "object_id": "17",
+    "Before_parsed_object_name": "table",
+    "easy_or_hard": "hard",
+    "dep_or_indep": "indep",
+    "step1_parsing": {
+      "target_class": "round table",
+      "attributes": [
+        "it's round"
+      ],
+      "conditions": [
+        "it has the most objects on top of it"
+      ],
+      "scene_feature": "The scene contains a round table with objects on top of it.",
+      "visual_query": [
+        "An image of a round table with the most objects on top of it"
+      ]
+    },
+    "parse_method": "api",
+    "confidence": 0.95
+  },
+  {
+    "query_idx": 18,
+    "scene_id": "scene0025_00",
+    "original_query": "It is a bottle of water betweem a white keyboard and a black keyboard. It is near a bottle of cola",
+    "object_id": "31",
+    "Before_parsed_object_name": "cup",
+    "easy_or_hard": "easy",
+    "dep_or_indep": "indep",
+    "step1_parsing": {
+      "target_class": "bottle",
+      "attributes": [
+        "it's a bottle of water"
+      ],
+      "conditions": [
+        "it's between a white keyboard and a black keyboard",
+        "it's near a bottle of cola"
+      ],
+      "scene_feature": "The scene contains a bottle of water positioned between a white keyboard and a black keyboard, with a bottle of cola nearby.",
+      "visual_query": [
+        "An image of a bottle of water between a white keyboard and a black keyboard near a bottle of cola"
+      ]
+    },
+    "parse_method": "api",
+    "confidence": 0.95
+  },
+  {
+    "query_idx": 19,
+    "scene_id": "scene0580_00",
+    "original_query": "The backpack on the floor next to the ipad on the bed",
+    "object_id": "9",
+    "Before_parsed_object_name": "backpack",
+    "easy_or_hard": "easy",
+    "dep_or_indep": "indep",
+    "step1_parsing": {
+      "target_class": "backpack",
+      "attributes": [],
+      "conditions": [
+        "it's on the floor",
+        "it's next to the ipad on the bed"
+      ],
+      "scene_feature": "The scene contains a backpack on the floor next to an ipad on a bed.",
+      "visual_query": [
+        "An image of a backpack on the floor next to an ipad on the bed"
+      ]
+    },
+    "parse_method": "api",
+    "confidence": 0.95
+  },
+  {
+    "query_idx": 20,
+    "scene_id": "scene0643_00",
+    "original_query": "The garbage can and not recycling bin",
+    "object_id": "29",
+    "Before_parsed_object_name": "trash can",
+    "easy_or_hard": "easy",
+    "dep_or_indep": "indep",
+    "step1_parsing": {
+      "target_class": "garbage can",
+      "attributes": [],
+      "conditions": [
+        "it's not the recycling bin"
+      ],
+      "scene_feature": "The scene contains a garbage can and a recycling bin.",
+      "visual_query": [
+        "An image of a garbage can that is not the recycling bin"
+      ]
+    },
+    "parse_method": "api",
+    "confidence": 0.95
+  },
+  {
+    "query_idx": 21,
+    "scene_id": "scene0063_00",
+    "original_query": "The chair is situated below the television and to the right of the microwave table.",
+    "object_id": "5",
+    "Before_parsed_object_name": "chair",
+    "easy_or_hard": "hard",
+    "dep_or_indep": "dep",
+    "step1_parsing": {
+      "target_class": "chair",
+      "attributes": [],
+      "conditions": [
+        "it's below the television",
+        "it's to the right of the microwave table"
+      ],
+      "scene_feature": "The scene contains a chair positioned below a television and to the right of a microwave table.",
+      "visual_query": [
+        "An image of a chair below the television and to the right of the microwave table"
+      ]
+    },
+    "parse_method": "api",
+    "confidence": 0.95
+  },
+  {
+    "query_idx": 22,
+    "scene_id": "scene0025_00",
+    "original_query": "When facing the door, the couch to the right.",
+    "object_id": "4",
+    "Before_parsed_object_name": "couch",
+    "easy_or_hard": "easy",
+    "dep_or_indep": "dep",
+    "step1_parsing": {
+      "target_class": "couch",
+      "attributes": [],
+      "conditions": [
+        "it's to the right when facing the door"
+      ],
+      "scene_feature": "The scene contains a door and a couch.",
+      "visual_query": [
+        "An image of a couch to the right when facing the door"
+      ]
+    },
+    "parse_method": "api",
+    "confidence": 0.95
+  },
+  {
+    "query_idx": 23,
+    "scene_id": "scene0629_00",
+    "original_query": "Pick the door that is slightly open, and is closer to the red an yellow painting.",
+    "object_id": "0",
+    "Before_parsed_object_name": "door",
+    "easy_or_hard": "easy",
+    "dep_or_indep": "indep",
+    "step1_parsing": {
+      "target_class": "door",
+      "attributes": [
+        "it's slightly open"
+      ],
+      "conditions": [
+        "it's closer to the red and yellow painting"
+      ],
+      "scene_feature": "The scene contains a door and a red and yellow painting.",
+      "visual_query": [
+        "An image of a slightly open door closer to the red and yellow painting"
+      ]
+    },
+    "parse_method": "api",
+    "confidence": 0.95
+  },
+  {
+    "query_idx": 24,
+    "scene_id": "scene0633_00",
+    "original_query": "The shelf you want is on the left of the armchair with the pillow. It's almost touching the chair.",
+    "object_id": "25",
+    "Before_parsed_object_name": "shelf",
+    "easy_or_hard": "easy",
+    "dep_or_indep": "dep",
+    "step1_parsing": {
+      "target_class": "shelf",
+      "attributes": [],
+      "conditions": [
+        "it's on the left of the armchair with the pillow",
+        "it's almost touching the chair"
+      ],
+      "scene_feature": "The scene contains a shelf positioned to the left of an armchair with a pillow.",
+      "visual_query": [
+        "An image of a shelf on the left of an armchair with a pillow, almost touching the chair"
+      ]
+    },
+    "parse_method": "api",
+    "confidence": 0.95
+  },
+  {
+    "query_idx": 25,
+    "scene_id": "scene0598_00",
+    "original_query": "Chair against the wall, closest to the window",
+    "object_id": "11",
+    "Before_parsed_object_name": "chair",
+    "easy_or_hard": "hard",
+    "dep_or_indep": "indep",
+    "step1_parsing": {
+      "target_class": "chair",
+      "attributes": [],
+      "conditions": [
+        "it's against the wall",
+        "it's closest to the window"
+      ],
+      "scene_feature": "The scene contains a chair positioned against a wall near a window.",
+      "visual_query": [
+        "An image of a chair against the wall closest to the window"
+      ]
+    },
+    "parse_method": "api",
+    "confidence": 0.95
+  },
+  {
+    "query_idx": 26,
+    "scene_id": "scene0378_00",
+    "original_query": "The green chair.",
+    "object_id": "40",
+    "Before_parsed_object_name": "office chair",
+    "easy_or_hard": "easy",
+    "dep_or_indep": "indep",
+    "step1_parsing": {
+      "target_class": "green chair",
+      "attributes": [
+        "it's green"
+      ],
+      "conditions": [],
+      "scene_feature": "The scene contains a green chair.",
+      "visual_query": [
+        "An image of a green chair"
+      ]
+    },
+    "parse_method": "api",
+    "confidence": 0.95
+  },
+  {
+    "query_idx": 27,
+    "scene_id": "scene0378_00",
+    "original_query": "Facing the door, the shelf to the right.",
+    "object_id": "37",
+    "Before_parsed_object_name": "bookshelf",
+    "easy_or_hard": "easy",
+    "dep_or_indep": "dep",
+    "step1_parsing": {
+      "target_class": "bookshelf",
+      "attributes": [],
+      "conditions": [
+        "when facing the door, it's on the right"
+      ],
+      "scene_feature": "The scene contains a door and a bookshelf, with the bookshelf located to the right when facing the door.",
+      "visual_query": [
+        "An image of the bookshelf to the right when facing the door"
+      ]
+    },
+    "parse_method": "api",
+    "confidence": 0.9
+  },
+  {
+    "query_idx": 28,
+    "scene_id": "scene0699_00",
+    "original_query": "tiny door in the corner",
+    "object_id": "18",
+    "Before_parsed_object_name": "door",
+    "easy_or_hard": "easy",
+    "dep_or_indep": "indep",
+    "step1_parsing": {
+      "target_class": "tiny door",
+      "attributes": [
+        "it's tiny"
+      ],
+      "conditions": [
+        "it's in the corner"
+      ],
+      "scene_feature": "The scene contains a tiny door in the corner.",
+      "visual_query": [
+        "An image of a tiny door in the corner"
+      ]
+    },
+    "parse_method": "api",
+    "confidence": 0.95
+  },
+  {
+    "query_idx": 29,
+    "scene_id": "scene0568_00",
+    "original_query": "The blue bentwood armchair on the left, sitting next to the black shelving unit, closest to the bookshelf.",
+    "object_id": "15",
+    "Before_parsed_object_name": "chair",
+    "easy_or_hard": "hard",
+    "dep_or_indep": "dep",
+    "step1_parsing": {
+      "target_class": "blue bentwood armchair",
+      "attributes": [
+        "it's blue",
+        "it's a bentwood armchair"
+      ],
+      "conditions": [
+        "it's on the left",
+        "it's sitting next to the black shelving unit",
+        "it's closest to the bookshelf"
+      ],
+      "scene_feature": "The scene contains a blue bentwood armchair, a black shelving unit, and a bookshelf.",
+      "visual_query": [
+        "An image of the blue bentwood armchair on the left next to the black shelving unit and closest to the bookshelf"
+      ]
+    },
+    "parse_method": "api",
+    "confidence": 0.95
+  },
+  {
+    "query_idx": 30,
+    "scene_id": "scene0435_00",
+    "original_query": "the black shoes in front of the door",
+    "object_id": "17",
+    "Before_parsed_object_name": "shoes",
+    "easy_or_hard": "easy",
+    "dep_or_indep": "dep",
+    "step1_parsing": {
+      "target_class": "black shoes",
+      "attributes": [
+        "they're black"
+      ],
+      "conditions": [
+        "they're in front of the door"
+      ],
+      "scene_feature": "The scene contains black shoes positioned in front of a door.",
+      "visual_query": [
+        "An image of black shoes in front of the door"
+      ]
+    },
+    "parse_method": "api",
+    "confidence": 0.95
+  },
+  {
+    "query_idx": 31,
+    "scene_id": "scene0462_00",
+    "original_query": "Printer on left, shelving on right, you want the back option of the two boxes",
+    "object_id": "21",
+    "Before_parsed_object_name": "box",
+    "easy_or_hard": "easy",
+    "dep_or_indep": "dep",
+    "step1_parsing": {
+      "target_class": "boxes",
+      "attributes": [],
+      "conditions": [
+        "it's the back option of the two boxes",
+        "it's positioned with a printer on the left and shelving on the right"
+      ],
+      "scene_feature": "The scene contains two boxes, with a printer on the left and shelving on the right.",
+      "visual_query": [
+        "An image of the back box of two boxes with a printer on the left and shelving on the right"
+      ]
+    },
+    "parse_method": "api",
+    "confidence": 0.95
+  },
+  {
+    "query_idx": 32,
+    "scene_id": "scene0077_00",
+    "original_query": "The printer directly in front of the window closest to the corner of the room.",
+    "object_id": "1",
+    "Before_parsed_object_name": "printer",
+    "easy_or_hard": "easy",
+    "dep_or_indep": "dep",
+    "step1_parsing": {
+      "target_class": "printer",
+      "attributes": [],
+      "conditions": [
+        "it's directly in front of the window",
+        "it's closest to the corner of the room"
+      ],
+      "scene_feature": "The scene contains a printer positioned in front of a window near a room corner.",
+      "visual_query": [
+        "An image of a printer directly in front of the window closest to the corner of the room"
+      ]
+    },
+    "parse_method": "api",
+    "confidence": 0.95
+  },
+  {
+    "query_idx": 33,
+    "scene_id": "scene0678_00",
+    "original_query": "The window in the middle of the room next to the black floor mat",
+    "object_id": "32",
+    "Before_parsed_object_name": "window",
+    "easy_or_hard": "hard",
+    "dep_or_indep": "indep",
+    "step1_parsing": {
+      "target_class": "window",
+      "attributes": [],
+      "conditions": [
+        "it's in the middle of the room",
+        "it's next to the black floor mat"
+      ],
+      "scene_feature": "The scene contains a window positioned in the middle of the room next to a black floor mat.",
+      "visual_query": [
+        "An image of a window in the middle of the room next to a black floor mat"
+      ]
+    },
+    "parse_method": "api",
+    "confidence": 0.95
+  },
+  {
+    "query_idx": 34,
+    "scene_id": "scene0550_00",
+    "original_query": "toilet paper on top of the paper towel dispenser, its the one at the bottom, closest to the window",
+    "object_id": "18",
+    "Before_parsed_object_name": "toilet paper",
+    "easy_or_hard": "hard",
+    "dep_or_indep": "indep",
+    "step1_parsing": {
+      "target_class": "toilet paper",
+      "attributes": [],
+      "conditions": [
+        "it's on top of the paper towel dispenser",
+        "it's at the bottom",
+        "it's closest to the window"
+      ],
+      "scene_feature": "The scene contains toilet paper on top of a paper towel dispenser near a window.",
+      "visual_query": [
+        "An image of toilet paper on top of the paper towel dispenser at the bottom closest to the window"
+      ]
+    },
+    "parse_method": "api",
+    "confidence": 0.95
+  },
+  {
+    "query_idx": 35,
+    "scene_id": "scene0647_00",
+    "original_query": "This is the round table by the closed white door.",
+    "object_id": "9",
+    "Before_parsed_object_name": "table",
+    "easy_or_hard": "hard",
+    "dep_or_indep": "indep",
+    "step1_parsing": {
+      "target_class": "round table",
+      "attributes": [
+        "it's round"
+      ],
+      "conditions": [
+        "it's by the closed white door"
+      ],
+      "scene_feature": "The scene contains a round table positioned by a closed white door.",
+      "visual_query": [
+        "An image of a round table by the closed white door"
+      ]
+    },
+    "parse_method": "api",
+    "confidence": 0.95
+  },
+  {
+    "query_idx": 36,
+    "scene_id": "scene0648_00",
+    "original_query": "The dresser under the bed, directly bechind an ottoman.",
+    "object_id": "27",
+    "Before_parsed_object_name": "dresser",
+    "easy_or_hard": "easy",
+    "dep_or_indep": "indep",
+    "step1_parsing": {
+      "target_class": "dresser",
+      "attributes": [],
+      "conditions": [
+        "it's under the bed",
+        "it's directly behind an ottoman"
+      ],
+      "scene_feature": "The scene contains a dresser positioned under a bed and directly behind an ottoman.",
+      "visual_query": [
+        "An image of a dresser under the bed directly behind an ottoman"
+      ]
+    },
+    "parse_method": "api",
+    "confidence": 0.95
+  },
+  {
+    "query_idx": 37,
+    "scene_id": "scene0565_00",
+    "original_query": "the door with glass inset, on the right of the transh can",
+    "object_id": "20",
+    "Before_parsed_object_name": "door",
+    "easy_or_hard": "easy",
+    "dep_or_indep": "indep",
+    "step1_parsing": {
+      "target_class": "door with glass inset",
+      "attributes": [
+        "it has a glass inset"
+      ],
+      "conditions": [
+        "it's on the right of the trash can"
+      ],
+      "scene_feature": "The scene contains a door with glass inset positioned relative to a trash can.",
+      "visual_query": [
+        "An image of a door with glass inset on the right of the trash can"
+      ]
+    },
+    "parse_method": "api",
+    "confidence": 0.95
+  },
+  {
+    "query_idx": 38,
+    "scene_id": "scene0474_00",
+    "original_query": "The backpack closest to the windows.",
+    "object_id": "9",
+    "Before_parsed_object_name": "backpack",
+    "easy_or_hard": "easy",
+    "dep_or_indep": "indep",
+    "step1_parsing": {
+      "target_class": "backpack",
+      "attributes": [],
+      "conditions": [
+        "it's closest to the windows"
+      ],
+      "scene_feature": "The scene contains a backpack and windows.",
+      "visual_query": [
+        "An image of the backpack closest to the windows"
+      ]
+    },
+    "parse_method": "api",
+    "confidence": 0.95
+  },
+  {
+    "query_idx": 39,
+    "scene_id": "scene0644_00",
+    "original_query": "The keyboard that is on the little side desk on the end of the big desks and is near the shelves.",
+    "object_id": "41",
+    "Before_parsed_object_name": "keyboard",
+    "easy_or_hard": "hard",
+    "dep_or_indep": "indep",
+    "step1_parsing": {
+      "target_class": "keyboard",
+      "attributes": [],
+      "conditions": [
+        "it's on the little side desk",
+        "the little side desk is on the end of the big desks",
+        "it's near the shelves"
+      ],
+      "scene_feature": "The scene contains a little side desk at the end of big desks, with a keyboard on it and shelves nearby.",
+      "visual_query": [
+        "An image of a keyboard on a little side desk at the end of big desks near the shelves"
+      ]
+    },
+    "parse_method": "api",
+    "confidence": 0.95
+  },
+  {
+    "query_idx": 40,
+    "scene_id": "scene0307_00",
+    "original_query": "the shelf next to the door, with a chair in front of it.",
+    "object_id": "24",
+    "Before_parsed_object_name": "shelf",
+    "easy_or_hard": "hard",
+    "dep_or_indep": "indep",
+    "step1_parsing": {
+      "target_class": "shelf",
+      "attributes": [],
+      "conditions": [
+        "it's next to the door",
+        "it has a chair in front of it"
+      ],
+      "scene_feature": "The scene contains a shelf next to a door with a chair in front of it.",
+      "visual_query": [
+        "An image of a shelf next to the door with a chair in front of it"
+      ]
+    },
+    "parse_method": "api",
+    "confidence": 0.95
+  },
+  {
+    "query_idx": 41,
+    "scene_id": "scene0221_00",
+    "original_query": "the brown chair is tucked under the desk with a tv",
+    "object_id": "29",
+    "Before_parsed_object_name": "chair",
+    "easy_or_hard": "easy",
+    "dep_or_indep": "dep",
+    "step1_parsing": {
+      "target_class": "brown chair",
+      "attributes": [
+        "it's brown"
+      ],
+      "conditions": [
+        "it's tucked under the desk",
+        "the desk has a tv"
+      ],
+      "scene_feature": "The scene contains a brown chair, a desk, and a tv.",
+      "visual_query": [
+        "An image of a brown chair tucked under a desk with a tv"
+      ]
+    },
+    "parse_method": "api",
+    "confidence": 0.95
+  },
+  {
+    "query_idx": 42,
+    "scene_id": "scene0249_00",
+    "original_query": "The window closest to the recycling bin.",
+    "object_id": "33",
+    "Before_parsed_object_name": "window",
+    "easy_or_hard": "easy",
+    "dep_or_indep": "indep",
+    "step1_parsing": {
+      "target_class": "window",
+      "attributes": [],
+      "conditions": [
+        "it's closest to the recycling bin"
+      ],
+      "scene_feature": "The scene contains a window and a recycling bin.",
+      "visual_query": [
+        "An image of the window closest to the recycling bin"
+      ]
+    },
+    "parse_method": "api",
+    "confidence": 0.95
+  },
+  {
+    "query_idx": 43,
+    "scene_id": "scene0208_00",
+    "original_query": "Find the box with the LONGEST set of bookcases, then choose the smaller one in the corner next to it on the left.",
+    "object_id": "1",
+    "Before_parsed_object_name": "bookshelf",
+    "easy_or_hard": "hard",
+    "dep_or_indep": "dep",
+    "step1_parsing": {
+      "target_class": "box",
+      "attributes": [
+        "it's smaller"
+      ],
+      "conditions": [
+        "it's in the corner",
+        "it's next to the box with the longest set of bookcases on the left"
+      ],
+      "scene_feature": "The scene contains a box with the longest set of bookcases and another smaller box in the corner next to it.",
+      "visual_query": [
+        "An image of a smaller box in the corner next to the box with the longest set of bookcases on the left"
+      ]
+    },
+    "parse_method": "api",
+    "confidence": 0.95
+  },
+  {
+    "query_idx": 44,
+    "scene_id": "scene0353_00",
+    "original_query": "The target is the shoes. the shoes in the back right corner, completely under the desk, tucked behind the wooden desk leg, the desk with a laptop on it. The shoes are hidden in the shadows behind the black backpack",
+    "object_id": "33",
+    "Before_parsed_object_name": "shoes",
+    "easy_or_hard": "hard",
+    "dep_or_indep": "indep",
+    "step1_parsing": {
+      "target_class": "shoes",
+      "attributes": [],
+      "conditions": [
+        "they are in the back right corner",
+        "they are completely under the desk",
+        "they are tucked behind the wooden desk leg",
+        "the desk has a laptop on it",
+        "they are hidden in the shadows behind the black backpack"
+      ],
+      "scene_feature": "The scene contains a desk with a laptop on it and a wooden leg, a black backpack, and shoes in the back right corner.",
+      "visual_query": [
+        "An image of shoes in the back right corner under a desk with laptop, tucked behind the wooden leg and hidden in shadows behind a black backpack"
+      ]
+    },
+    "parse_method": "api",
+    "confidence": 0.95
+  },
+  {
+    "query_idx": 45,
+    "scene_id": "scene0427_00",
+    "original_query": "chair near the table facing the chair in the corner",
+    "object_id": "4",
+    "Before_parsed_object_name": "chair",
+    "easy_or_hard": "hard",
+    "dep_or_indep": "dep",
+    "step1_parsing": {
+      "target_class": "chair",
+      "attributes": [],
+      "conditions": [
+        "it's near the table",
+        "it's facing the chair in the corner"
+      ],
+      "scene_feature": "The scene contains a chair near a table, with another chair located in the corner.",
+      "visual_query": [
+        "An image of a chair near the table facing the chair in the corner"
+      ]
+    },
+    "parse_method": "api",
+    "confidence": 0.95
+  },
+  {
+    "query_idx": 46,
+    "scene_id": "scene0696_00",
+    "original_query": "If you face the two monitors, pick the one of the left side that is closer to the window.",
+    "object_id": "4",
+    "Before_parsed_object_name": "monitor",
+    "easy_or_hard": "easy",
+    "dep_or_indep": "dep",
+    "step1_parsing": {
+      "target_class": "monitor",
+      "attributes": [],
+      "conditions": [
+        "it's on the left side",
+        "it's closer to the window"
+      ],
+      "scene_feature": "The scene contains two monitors positioned such that one is on the left side and closer to a window.",
+      "visual_query": [
+        "An image of the left monitor closer to the window among two monitors"
+      ]
+    },
+    "parse_method": "api",
+    "confidence": 0.95
+  },
+  {
+    "query_idx": 47,
+    "scene_id": "scene0251_00",
+    "original_query": "The open door by the trash cans, leading into a room with white flooring.",
+    "object_id": "14",
+    "Before_parsed_object_name": "door",
+    "easy_or_hard": "hard",
+    "dep_or_indep": "indep",
+    "step1_parsing": {
+      "target_class": "open door",
+      "attributes": [
+        "it's open"
+      ],
+      "conditions": [
+        "it's by the trash cans",
+        "it's leading into a room with white flooring"
+      ],
+      "scene_feature": "The scene contains an open door positioned near trash cans, leading into a room with white flooring.",
+      "visual_query": [
+        "An image of an open door by the trash cans leading into a room with white flooring"
+      ]
+    },
+    "parse_method": "api",
+    "confidence": 0.95
+  },
+  {
+    "query_idx": 48,
+    "scene_id": "scene0648_00",
+    "original_query": "The dresser underneath the bed with a purple covering.",
+    "object_id": "28",
+    "Before_parsed_object_name": "dresser",
+    "easy_or_hard": "easy",
+    "dep_or_indep": "indep",
+    "step1_parsing": {
+      "target_class": "dresser",
+      "attributes": [],
+      "conditions": [
+        "it's underneath the bed",
+        "it has a purple covering"
+      ],
+      "scene_feature": "The scene contains a dresser with a purple covering positioned underneath a bed.",
+      "visual_query": [
+        "An image of a dresser with a purple covering underneath the bed"
+      ]
+    },
+    "parse_method": "api",
+    "confidence": 0.95
+  },
+  {
+    "query_idx": 49,
+    "scene_id": "scene0050_00",
+    "original_query": "The doors closest to the chair.",
+    "object_id": "8",
+    "Before_parsed_object_name": "doors",
+    "easy_or_hard": "easy",
+    "dep_or_indep": "indep",
+    "step1_parsing": {
+      "target_class": "doors",
+      "attributes": [],
+      "conditions": [
+        "they are closest to the chair"
+      ],
+      "scene_feature": "The scene contains doors and a chair.",
+      "visual_query": [
+        "An image of the doors closest to the chair"
+      ]
+    },
+    "parse_method": "api",
+    "confidence": 0.95
+  },
+  {
+    "query_idx": 50,
+    "scene_id": "scene0462_00",
+    "original_query": "The smaller white colored box against the wall next to the green bucket",
+    "object_id": "21",
+    "Before_parsed_object_name": "box",
+    "easy_or_hard": "easy",
+    "dep_or_indep": "indep",
+    "step1_parsing": {
+      "target_class": "smaller white box",
+      "attributes": [
+        "it's smaller",
+        "it's white colored"
+      ],
+      "conditions": [
+        "it's against the wall",
+        "it's next to the green bucket"
+      ],
+      "scene_feature": "The scene contains a smaller white box positioned against a wall next to a green bucket.",
+      "visual_query": [
+        "An image of a smaller white box against the wall next to a green bucket"
+      ]
+    },
+    "parse_method": "api",
+    "confidence": 0.95
+  },
+  {
+    "query_idx": 51,
+    "scene_id": "scene0231_00",
+    "original_query": "the trash can that has some multicolored folder things on the wall above it",
+    "object_id": "31",
+    "Before_parsed_object_name": "trash can",
+    "easy_or_hard": "easy",
+    "dep_or_indep": "indep",
+    "step1_parsing": {
+      "target_class": "trash can",
+      "attributes": [],
+      "conditions": [
+        "it has some multicolored folder things on the wall above it"
+      ],
+      "scene_feature": "The scene contains a trash can with multicolored folder things on the wall above it.",
+      "visual_query": [
+        "An image of a trash can with multicolored folder things on the wall above it"
+      ]
+    },
+    "parse_method": "api",
+    "confidence": 0.95
+  },
+  {
+    "query_idx": 52,
+    "scene_id": "scene0527_00",
+    "original_query": "It is the towel on the wall that is the furthest from the sinks.",
+    "object_id": "23",
+    "Before_parsed_object_name": "towel",
+    "easy_or_hard": "hard",
+    "dep_or_indep": "indep",
+    "step1_parsing": {
+      "target_class": "towel",
+      "attributes": [],
+      "conditions": [
+        "it's on the wall",
+        "it's the furthest from the sinks"
+      ],
+      "scene_feature": "The scene contains a towel on a wall and sinks.",
+      "visual_query": [
+        "An image of the towel on the wall that is the furthest from the sinks"
+      ]
+    },
+    "parse_method": "api",
+    "confidence": 0.95
+  },
+  {
+    "query_idx": 53,
+    "scene_id": "scene0030_00",
+    "original_query": "The table is the lighter one, with a blue rolling chair tucked under it. It's facing towards the bookshelf. on the right is a darker table with a stapler",
+    "object_id": "48",
+    "Before_parsed_object_name": "table",
+    "easy_or_hard": "hard",
+    "dep_or_indep": "indep",
+    "step1_parsing": {
+      "target_class": "lighter table",
+      "attributes": [
+        "it's lighter in color"
+      ],
+      "conditions": [
+        "it has a blue rolling chair tucked under it",
+        "it's facing towards the bookshelf",
+        "on its right is a darker table with a stapler"
+      ],
+      "scene_feature": "The scene contains a lighter table with a blue rolling chair, a bookshelf it faces, and a darker table with a stapler to its right.",
+      "visual_query": [
+        "An image of a lighter table with a blue rolling chair tucked under it facing a bookshelf, with a darker table with a stapler on its right"
+      ]
+    },
+    "parse_method": "api",
+    "confidence": 0.95
+  },
+  {
+    "query_idx": 54,
+    "scene_id": "scene0207_00",
+    "original_query": "Look for the window that is closer to the olive green sofa.",
+    "object_id": "12",
+    "Before_parsed_object_name": "window",
+    "easy_or_hard": "easy",
+    "dep_or_indep": "indep",
+    "step1_parsing": {
+      "target_class": "window",
+      "attributes": [],
+      "conditions": [
+        "it's closer to the olive green sofa"
+      ],
+      "scene_feature": "The scene contains a window and an olive green sofa.",
+      "visual_query": [
+        "An image of the window that is closer to the olive green sofa"
+      ]
+    },
+    "parse_method": "api",
+    "confidence": 0.95
+  },
+  {
+    "query_idx": 55,
+    "scene_id": "scene0208_00",
+    "original_query": "This is the angled bookshelf far away from the corner of bookshelfs",
+    "object_id": "106",
+    "Before_parsed_object_name": "bookshelf",
+    "easy_or_hard": "hard",
+    "dep_or_indep": "indep",
+    "step1_parsing": {
+      "target_class": "angled bookshelf",
+      "attributes": [
+        "it's angled"
+      ],
+      "conditions": [
+        "it's far away from the corner of bookshelves"
+      ],
+      "scene_feature": "The scene contains an angled bookshelf positioned far away from a corner of bookshelves.",
+      "visual_query": [
+        "An image of an angled bookshelf far away from the corner of bookshelves"
+      ]
+    },
+    "parse_method": "api",
+    "confidence": 0.95
+  },
+  {
+    "query_idx": 56,
+    "scene_id": "scene0187_00",
+    "original_query": "the chair withh nothing colorful around it",
+    "object_id": "1",
+    "Before_parsed_object_name": "chair",
+    "easy_or_hard": "hard",
+    "dep_or_indep": "indep",
+    "step1_parsing": {
+      "target_class": "chair",
+      "attributes": [],
+      "conditions": [
+        "it has nothing colorful around it"
+      ],
+      "scene_feature": "The scene contains a chair with nothing colorful around it.",
+      "visual_query": [
+        "An image of a chair with nothing colorful around it"
+      ]
+    },
+    "parse_method": "api",
+    "confidence": 0.95
+  },
+  {
+    "query_idx": 57,
+    "scene_id": "scene0149_00",
+    "original_query": "The kitchen cabinets, sink, and counter plus part of the floor",
+    "object_id": "0",
+    "Before_parsed_object_name": "kitchen counter",
+    "easy_or_hard": "easy",
+    "dep_or_indep": "indep",
+    "step1_parsing": {
+      "target_class": "kitchen counter",
+      "attributes": [],
+      "conditions": [],
+      "scene_feature": "The scene contains kitchen cabinets, a sink, a counter, and part of the floor.",
+      "visual_query": [
+        "An image of a kitchen counter with cabinets, sink, and part of the floor"
+      ]
+    },
+    "parse_method": "api",
+    "confidence": 0.95
+  },
+  {
+    "query_idx": 58,
+    "scene_id": "scene0553_00",
+    "original_query": "Toilet paper located directly below the metal holding bar and directly to the left of the toilet.",
+    "object_id": "8",
+    "Before_parsed_object_name": "toilet paper",
+    "easy_or_hard": "easy",
+    "dep_or_indep": "dep",
+    "step1_parsing": {
+      "target_class": "toilet paper",
+      "attributes": [],
+      "conditions": [
+        "it's located directly below the metal holding bar",
+        "it's directly to the left of the toilet"
+      ],
+      "scene_feature": "The scene contains toilet paper positioned below a metal holding bar and to the left of a toilet.",
+      "visual_query": [
+        "An image of toilet paper directly below a metal holding bar and directly to the left of the toilet"
+      ]
+    },
+    "parse_method": "api",
+    "confidence": 0.95
+  },
+  {
+    "query_idx": 59,
+    "scene_id": "scene0607_00",
+    "original_query": "the sink on the right-hand side",
+    "object_id": "16",
+    "Before_parsed_object_name": "sink",
+    "easy_or_hard": "easy",
+    "dep_or_indep": "dep",
+    "step1_parsing": {
+      "target_class": "sink",
+      "attributes": [],
+      "conditions": [
+        "it's on the right-hand side"
+      ],
+      "scene_feature": "The scene contains a sink positioned on the right-hand side.",
+      "visual_query": [
+        "An image of a sink on the right-hand side"
+      ]
+    },
+    "parse_method": "api",
+    "confidence": 0.95
+  },
+  {
+    "query_idx": 60,
+    "scene_id": "scene0314_00",
+    "original_query": "Facing the shelves, choose the chair on the right closest to you.",
+    "object_id": "8",
+    "Before_parsed_object_name": "office chair",
+    "easy_or_hard": "hard",
+    "dep_or_indep": "dep",
+    "step1_parsing": {
+      "target_class": "chair",
+      "attributes": [],
+      "conditions": [
+        "it's facing the shelves",
+        "it's on the right",
+        "it's closest to you"
+      ],
+      "scene_feature": "The scene contains shelves and a chair.",
+      "visual_query": [
+        "An image of a chair facing the shelves on the right closest to you"
+      ]
+    },
+    "parse_method": "api",
+    "confidence": 0.95
+  },
+  {
+    "query_idx": 61,
+    "scene_id": "scene0580_00",
+    "original_query": "If you are standing at the foot of the bed, choose the pillow on the left.",
+    "object_id": "17",
+    "Before_parsed_object_name": "pillow",
+    "easy_or_hard": "easy",
+    "dep_or_indep": "dep",
+    "step1_parsing": {
+      "target_class": "pillow",
+      "attributes": [],
+      "conditions": [
+        "it's on the left when standing at the foot of the bed"
+      ],
+      "scene_feature": "The scene contains a bed with pillows.",
+      "visual_query": [
+        "An image of the pillow on the left from the foot of the bed"
+      ]
+    },
+    "parse_method": "api",
+    "confidence": 0.95
+  },
+  {
+    "query_idx": 62,
+    "scene_id": "scene0633_00",
+    "original_query": "It's the large curtain on the window with a small white table in front of it.",
+    "object_id": "22",
+    "Before_parsed_object_name": "curtain",
+    "easy_or_hard": "easy",
+    "dep_or_indep": "dep",
+    "step1_parsing": {
+      "target_class": "large curtain",
+      "attributes": [
+        "it's large"
+      ],
+      "conditions": [
+        "it's on the window",
+        "it has a small white table in front of it"
+      ],
+      "scene_feature": "The scene contains a window with a curtain and a small white table positioned in front of it.",
+      "visual_query": [
+        "An image of a large curtain on the window with a small white table in front of it"
+      ]
+    },
+    "parse_method": "api",
+    "confidence": 0.95
+  },
+  {
+    "query_idx": 63,
+    "scene_id": "scene0435_00",
+    "original_query": "These shoes are adjacent to the nearby door rather than in front of it.",
+    "object_id": "16",
+    "Before_parsed_object_name": "shoes",
+    "easy_or_hard": "easy",
+    "dep_or_indep": "dep",
+    "step1_parsing": {
+      "target_class": "shoes",
+      "attributes": [],
+      "conditions": [
+        "they are adjacent to the nearby door",
+        "they are not in front of the door"
+      ],
+      "scene_feature": "The scene contains shoes positioned near a door.",
+      "visual_query": [
+        "An image of shoes adjacent to the nearby door rather than in front of it"
+      ]
+    },
+    "parse_method": "api",
+    "confidence": 0.95
+  },
+  {
+    "query_idx": 64,
+    "scene_id": "scene0086_00",
+    "original_query": "The smallest bathroom stall",
+    "object_id": "28",
+    "Before_parsed_object_name": "bathroom stall",
+    "easy_or_hard": "easy",
+    "dep_or_indep": "indep",
+    "step1_parsing": {
+      "target_class": "bathroom stall",
+      "attributes": [
+        "it's the smallest"
+      ],
+      "conditions": [],
+      "scene_feature": "The scene contains bathroom stalls.",
+      "visual_query": [
+        "An image of the smallest bathroom stall"
+      ]
+    },
+    "parse_method": "api",
+    "confidence": 0.95
+  },
+  {
+    "query_idx": 65,
+    "scene_id": "scene0231_00",
+    "original_query": "Facing the wall with pictures, the picture on the right. pandas on the picture.",
+    "object_id": "20",
+    "Before_parsed_object_name": "picture",
+    "easy_or_hard": "hard",
+    "dep_or_indep": "dep",
+    "step1_parsing": {
+      "target_class": "picture",
+      "attributes": [
+        "it has pandas on it"
+      ],
+      "conditions": [
+        "it's on the right side of the wall with pictures",
+        "it's facing the wall with pictures"
+      ],
+      "scene_feature": "The scene contains a wall with pictures.",
+      "visual_query": [
+        "An image of the right picture with pandas on it on a wall with pictures"
+      ]
+    },
+    "parse_method": "api",
+    "confidence": 0.95
+  },
+  {
+    "query_idx": 66,
+    "scene_id": "scene0699_00",
+    "original_query": "The backpack close to the bed on the floor",
+    "object_id": "27",
+    "Before_parsed_object_name": "backpack",
+    "easy_or_hard": "easy",
+    "dep_or_indep": "indep",
+    "step1_parsing": {
+      "target_class": "backpack",
+      "attributes": [],
+      "conditions": [
+        "it's close to the bed",
+        "it's on the floor"
+      ],
+      "scene_feature": "The scene contains a backpack positioned close to a bed on the floor.",
+      "visual_query": [
+        "An image of a backpack close to the bed on the floor"
+      ]
+    },
+    "parse_method": "api",
+    "confidence": 0.95
+  },
+  {
+    "query_idx": 67,
+    "scene_id": "scene0222_00",
+    "original_query": "The window on the right that has a fan in front of the middle of it",
+    "object_id": "29",
+    "Before_parsed_object_name": "window",
+    "easy_or_hard": "easy",
+    "dep_or_indep": "dep",
+    "step1_parsing": {
+      "target_class": "window",
+      "attributes": [],
+      "conditions": [
+        "it's on the right",
+        "it has a fan in front of the middle of it"
+      ],
+      "scene_feature": "The scene contains a window on the right with a fan positioned in front of its middle.",
+      "visual_query": [
+        "An image of the window on the right with a fan in front of its middle"
+      ]
+    },
+    "parse_method": "api",
+    "confidence": 0.95
+  },
+  {
+    "query_idx": 68,
+    "scene_id": "scene0643_00",
+    "original_query": "The desk that has something teal/light blue sitting on it",
+    "object_id": "0",
+    "Before_parsed_object_name": "desk",
+    "easy_or_hard": "hard",
+    "dep_or_indep": "indep",
+    "step1_parsing": {
+      "target_class": "desk",
+      "attributes": [],
+      "conditions": [
+        "it has something teal/light blue sitting on it"
+      ],
+      "scene_feature": "The scene contains a desk with a teal/light blue object sitting on it.",
+      "visual_query": [
+        "An image of a desk with something teal/light blue sitting on it"
+      ]
+    },
+    "parse_method": "api",
+    "confidence": 0.95
+  },
+  {
+    "query_idx": 69,
+    "scene_id": "scene0598_00",
+    "original_query": "If you are standing in the middle of the room facing the two monitors, you are looking for the monitor on your right.",
+    "object_id": "3",
+    "Before_parsed_object_name": "monitor",
+    "easy_or_hard": "easy",
+    "dep_or_indep": "dep",
+    "step1_parsing": {
+      "target_class": "monitor",
+      "attributes": [],
+      "conditions": [
+        "it's on the right side when standing in the middle of the room facing the two monitors"
+      ],
+      "scene_feature": "The scene contains a room with two monitors.",
+      "visual_query": [
+        "An image of the right monitor when facing two monitors from the middle of the room"
+      ]
+    },
+    "parse_method": "api",
+    "confidence": 0.95
+  },
+  {
+    "query_idx": 70,
+    "scene_id": "scene0063_00",
+    "original_query": "The wooden chair is tucked inside the black table. It's on the rightmost and is positioned facing the refrigerator.",
+    "object_id": "7",
+    "Before_parsed_object_name": "chair",
+    "easy_or_hard": "hard",
+    "dep_or_indep": "dep",
+    "step1_parsing": {
+      "target_class": "wooden chair",
+      "attributes": [
+        "it's wooden"
+      ],
+      "conditions": [
+        "it's tucked inside the black table",
+        "it's on the rightmost",
+        "it's positioned facing the refrigerator"
+      ],
+      "scene_feature": "The scene contains a wooden chair, a black table, and a refrigerator.",
+      "visual_query": [
+        "An image of a wooden chair tucked inside the black table on the rightmost side facing the refrigerator"
+      ]
+    },
+    "parse_method": "api",
+    "confidence": 0.95
+  },
+  {
+    "query_idx": 71,
+    "scene_id": "scene0412_00",
+    "original_query": "the trash bin in the right corner behind the blue trash can",
+    "object_id": "15",
+    "Before_parsed_object_name": "trash can",
+    "easy_or_hard": "hard",
+    "dep_or_indep": "dep",
+    "step1_parsing": {
+      "target_class": "trash bin",
+      "attributes": [],
+      "conditions": [
+        "it's in the right corner",
+        "it's behind the blue trash can"
+      ],
+      "scene_feature": "The scene contains a trash bin positioned in the right corner behind a blue trash can.",
+      "visual_query": [
+        "An image of a trash bin in the right corner behind a blue trash can"
+      ]
+    },
+    "parse_method": "api",
+    "confidence": 0.95
+  },
+  {
+    "query_idx": 72,
+    "scene_id": "scene0046_00",
+    "original_query": "The white shoes near the chair.",
+    "object_id": "49",
+    "Before_parsed_object_name": "shoes",
+    "easy_or_hard": "easy",
+    "dep_or_indep": "indep",
+    "step1_parsing": {
+      "target_class": "white shoes",
+      "attributes": [
+        "they're white"
+      ],
+      "conditions": [
+        "they're near the chair"
+      ],
+      "scene_feature": "The scene contains white shoes positioned near a chair.",
+      "visual_query": [
+        "An image of white shoes near the chair"
+      ]
+    },
+    "parse_method": "api",
+    "confidence": 0.95
+  },
+  {
+    "query_idx": 73,
+    "scene_id": "scene0607_00",
+    "original_query": "The chair is in front of the table brown cabinet by sink",
+    "object_id": "9",
+    "Before_parsed_object_name": "chair",
+    "easy_or_hard": "hard",
+    "dep_or_indep": "dep",
+    "step1_parsing": {
+      "target_class": "chair",
+      "attributes": [],
+      "conditions": [
+        "it's in front of the table brown cabinet by sink"
+      ],
+      "scene_feature": "The scene contains a chair positioned in front of a table brown cabinet by a sink.",
+      "visual_query": [
+        "An image of a chair in front of the table brown cabinet by sink"
+      ]
+    },
+    "parse_method": "api",
+    "confidence": 0.95
+  },
+  {
+    "query_idx": 74,
+    "scene_id": "scene0580_00",
+    "original_query": "Facing the doors, the door on the left.",
+    "object_id": "25",
+    "Before_parsed_object_name": "door",
+    "easy_or_hard": "easy",
+    "dep_or_indep": "dep",
+    "step1_parsing": {
+      "target_class": "door",
+      "attributes": [],
+      "conditions": [
+        "it's on the left",
+        "it's facing the doors"
+      ],
+      "scene_feature": "The scene contains doors.",
+      "visual_query": [
+        "An image of the left door facing the doors"
+      ]
+    },
+    "parse_method": "api",
+    "confidence": 0.95
+  },
+  {
+    "query_idx": 75,
+    "scene_id": "scene0343_00",
+    "original_query": "The middle rolling cart, white in color, next to the teal and tan",
+    "object_id": "8",
+    "Before_parsed_object_name": "cart",
+    "easy_or_hard": "hard",
+    "dep_or_indep": "indep",
+    "step1_parsing": {
+      "target_class": "white rolling cart",
+      "attributes": [
+        "it's white in color",
+        "it's a rolling cart"
+      ],
+      "conditions": [
+        "it's the middle one",
+        "it's next to the teal and tan"
+      ],
+      "scene_feature": "The scene contains a white rolling cart positioned next to teal and tan objects.",
+      "visual_query": [
+        "An image of the middle white rolling cart next to the teal and tan"
+      ]
+    },
+    "parse_method": "api",
+    "confidence": 0.95
+  },
+  {
+    "query_idx": 76,
+    "scene_id": "scene0700_00",
+    "original_query": "the backpack on the floor",
+    "object_id": "6",
+    "Before_parsed_object_name": "backpack",
+    "easy_or_hard": "easy",
+    "dep_or_indep": "indep",
+    "step1_parsing": {
+      "target_class": "backpack",
+      "attributes": [],
+      "conditions": [
+        "it's on the floor"
+      ],
+      "scene_feature": "The scene contains a backpack on the floor.",
+      "visual_query": [
+        "An image of a backpack on the floor"
+      ]
+    },
+    "parse_method": "api",
+    "confidence": 0.95
+  },
+  {
+    "query_idx": 77,
+    "scene_id": "scene0494_00",
+    "original_query": "The chair against the whiteboard on the right side.",
+    "object_id": "11",
+    "Before_parsed_object_name": "chair",
+    "easy_or_hard": "hard",
+    "dep_or_indep": "dep",
+    "step1_parsing": {
+      "target_class": "chair",
+      "attributes": [],
+      "conditions": [
+        "it's against the whiteboard",
+        "it's on the right side"
+      ],
+      "scene_feature": "The scene contains a chair positioned against a whiteboard.",
+      "visual_query": [
+        "An image of a chair against the whiteboard on the right side"
+      ]
+    },
+    "parse_method": "api",
+    "confidence": 0.95
+  },
+  {
+    "query_idx": 78,
+    "scene_id": "scene0580_00",
+    "original_query": "Choose the backpack in the corner closer to the window",
+    "object_id": "16",
+    "Before_parsed_object_name": "backpack",
+    "easy_or_hard": "easy",
+    "dep_or_indep": "indep",
+    "step1_parsing": {
+      "target_class": "backpack",
+      "attributes": [],
+      "conditions": [
+        "it's in the corner",
+        "it's closer to the window"
+      ],
+      "scene_feature": "The scene contains a backpack in a corner near a window.",
+      "visual_query": [
+        "An image of a backpack in the corner closer to the window"
+      ]
+    },
+    "parse_method": "api",
+    "confidence": 0.95
+  },
+  {
+    "query_idx": 79,
+    "scene_id": "scene0343_00",
+    "original_query": "Facing the tables, the second table from the left.",
+    "object_id": "15",
+    "Before_parsed_object_name": "table",
+    "easy_or_hard": "hard",
+    "dep_or_indep": "dep",
+    "step1_parsing": {
+      "target_class": "table",
+      "attributes": [],
+      "conditions": [
+        "it's facing the tables",
+        "it's the second table from the left"
+      ],
+      "scene_feature": "The scene contains tables arranged in a row.",
+      "visual_query": [
+        "An image of the second table from the left facing the tables"
+      ]
+    },
+    "parse_method": "api",
+    "confidence": 0.95
+  },
+  {
+    "query_idx": 80,
+    "scene_id": "scene0670_00",
+    "original_query": "the towel on the left side of the oven door",
+    "object_id": "13",
+    "Before_parsed_object_name": "towel",
+    "easy_or_hard": "easy",
+    "dep_or_indep": "dep",
+    "step1_parsing": {
+      "target_class": "towel",
+      "attributes": [],
+      "conditions": [
+        "it's on the left side of the oven door"
+      ],
+      "scene_feature": "The scene contains a towel positioned on the left side of an oven door.",
+      "visual_query": [
+        "An image of a towel on the left side of the oven door"
+      ]
+    },
+    "parse_method": "api",
+    "confidence": 0.95
+  },
+  {
+    "query_idx": 81,
+    "scene_id": "scene0678_00",
+    "original_query": "The correct window is taller and touches the ground.",
+    "object_id": "32",
+    "Before_parsed_object_name": "window",
+    "easy_or_hard": "hard",
+    "dep_or_indep": "indep",
+    "step1_parsing": {
+      "target_class": "taller window",
+      "attributes": [
+        "it's taller",
+        "it touches the ground"
+      ],
+      "conditions": [],
+      "scene_feature": "The scene contains a window that is taller and touches the ground.",
+      "visual_query": [
+        "An image of a taller window that touches the ground"
+      ]
+    },
+    "parse_method": "api",
+    "confidence": 0.95
+  },
+  {
+    "query_idx": 82,
+    "scene_id": "scene0671_00",
+    "original_query": "Choose the black backpack hanging on the wall.",
+    "object_id": "16",
+    "Before_parsed_object_name": "backpack",
+    "easy_or_hard": "hard",
+    "dep_or_indep": "indep",
+    "step1_parsing": {
+      "target_class": "black backpack",
+      "attributes": [
+        "it's black"
+      ],
+      "conditions": [
+        "it's hanging on the wall"
+      ],
+      "scene_feature": "The scene contains a black backpack hanging on a wall.",
+      "visual_query": [
+        "An image of a black backpack hanging on the wall"
+      ]
+    },
+    "parse_method": "api",
+    "confidence": 0.95
+  },
+  {
+    "query_idx": 83,
+    "scene_id": "scene0207_00",
+    "original_query": "The only office style chair in the room",
+    "object_id": "11",
+    "Before_parsed_object_name": "chair",
+    "easy_or_hard": "easy",
+    "dep_or_indep": "indep",
+    "step1_parsing": {
+      "target_class": "office style chair",
+      "attributes": [
+        "it's an office style chair"
+      ],
+      "conditions": [
+        "it's the only one in the room"
+      ],
+      "scene_feature": "The scene contains a room with an office style chair.",
+      "visual_query": [
+        "An image of the only office style chair in the room"
+      ]
+    },
+    "parse_method": "api",
+    "confidence": 0.95
+  },
+  {
+    "query_idx": 84,
+    "scene_id": "scene0535_00",
+    "original_query": "The correct box is in the middle.",
+    "object_id": "29",
+    "Before_parsed_object_name": "box",
+    "easy_or_hard": "hard",
+    "dep_or_indep": "indep",
+    "step1_parsing": {
+      "target_class": "box",
+      "attributes": [
+        "it's correct"
+      ],
+      "conditions": [
+        "it's in the middle"
+      ],
+      "scene_feature": "The scene contains a box.",
+      "visual_query": [
+        "An image of the correct box in the middle"
+      ]
+    },
+    "parse_method": "api",
+    "confidence": 0.95
+  },
+  {
+    "query_idx": 85,
+    "scene_id": "scene0578_00",
+    "original_query": "The glass pane sitting directly atop the door frame. It's the highest.",
+    "object_id": "13",
+    "Before_parsed_object_name": "window",
+    "easy_or_hard": "hard",
+    "dep_or_indep": "indep",
+    "step1_parsing": {
+      "target_class": "window",
+      "attributes": [
+        "it's a glass pane"
+      ],
+      "conditions": [
+        "it's sitting directly atop the door frame",
+        "it's the highest"
+      ],
+      "scene_feature": "The scene contains a glass pane window sitting directly atop a door frame.",
+      "visual_query": [
+        "An image of the highest glass pane window sitting directly atop a door frame"
+      ]
+    },
+    "parse_method": "api+repair",
+    "confidence": 0.8
+  },
+  {
+    "query_idx": 86,
+    "scene_id": "scene0565_00",
+    "original_query": "the white board on the floor, with a white bracket below, on the right of the desk with a monitor",
+    "object_id": "4",
+    "Before_parsed_object_name": "monitor",
+    "easy_or_hard": "hard",
+    "dep_or_indep": "indep",
+    "step1_parsing": {
+      "target_class": "white board",
+      "attributes": [
+        "it's white"
+      ],
+      "conditions": [
+        "it's on the floor",
+        "it has a white bracket below",
+        "it's on the right of the desk with a monitor"
+      ],
+      "scene_feature": "The scene contains a white board on the floor with a white bracket below, positioned to the right of a desk with a monitor.",
+      "visual_query": [
+        "An image of a white board on the floor with a white bracket below on the right of the desk with a monitor"
+      ]
+    },
+    "parse_method": "api",
+    "confidence": 0.95
+  },
+  {
+    "query_idx": 87,
+    "scene_id": "scene0050_00",
+    "original_query": "The door that is directly south of the arm chair.",
+    "object_id": "9",
+    "Before_parsed_object_name": "door",
+    "easy_or_hard": "easy",
+    "dep_or_indep": "indep",
+    "step1_parsing": {
+      "target_class": "door",
+      "attributes": [],
+      "conditions": [
+        "it's directly south of the arm chair"
+      ],
+      "scene_feature": "The scene contains a door and an arm chair.",
+      "visual_query": [
+        "An image of a door directly south of the arm chair"
+      ]
+    },
+    "parse_method": "api",
+    "confidence": 0.95
+  },
+  {
+    "query_idx": 88,
+    "scene_id": "scene0435_00",
+    "original_query": "The picture above the desk.",
+    "object_id": "57",
+    "Before_parsed_object_name": "picture",
+    "easy_or_hard": "easy",
+    "dep_or_indep": "indep",
+    "step1_parsing": {
+      "target_class": "picture",
+      "attributes": [],
+      "conditions": [
+        "it's above the desk"
+      ],
+      "scene_feature": "The scene contains a picture positioned above a desk.",
+      "visual_query": [
+        "An image of a picture above the desk"
+      ]
+    },
+    "parse_method": "api",
+    "confidence": 0.95
+  },
+  {
+    "query_idx": 89,
+    "scene_id": "scene0697_00",
+    "original_query": "the lamp on the stand with two remotes",
+    "object_id": "19",
+    "Before_parsed_object_name": "lamp",
+    "easy_or_hard": "easy",
+    "dep_or_indep": "indep",
+    "step1_parsing": {
+      "target_class": "lamp",
+      "attributes": [],
+      "conditions": [
+        "it's on the stand",
+        "the stand has two remotes"
+      ],
+      "scene_feature": "The scene contains a lamp on a stand with two remotes.",
+      "visual_query": [
+        "An image of a lamp on the stand with two remotes"
+      ]
+    },
+    "parse_method": "api",
+    "confidence": 0.95
+  },
+  {
+    "query_idx": 90,
+    "scene_id": "scene0704_00",
+    "original_query": "The cabinets above the printer",
+    "object_id": "14",
+    "Before_parsed_object_name": "cabinets",
+    "easy_or_hard": "hard",
+    "dep_or_indep": "indep",
+    "step1_parsing": {
+      "target_class": "cabinets",
+      "attributes": [],
+      "conditions": [
+        "they are above the printer"
+      ],
+      "scene_feature": "The scene contains cabinets positioned above a printer.",
+      "visual_query": [
+        "An image of cabinets above the printer"
+      ]
+    },
+    "parse_method": "api",
+    "confidence": 0.95
+  },
+  {
+    "query_idx": 91,
+    "scene_id": "scene0648_00",
+    "original_query": "Find the backpack that is in between the desk and the fan.",
+    "object_id": "4",
+    "Before_parsed_object_name": "backpack",
+    "easy_or_hard": "easy",
+    "dep_or_indep": "indep",
+    "step1_parsing": {
+      "target_class": "backpack",
+      "attributes": [],
+      "conditions": [
+        "it's in between the desk and the fan"
+      ],
+      "scene_feature": "The scene contains a backpack positioned between a desk and a fan.",
+      "visual_query": [
+        "An image of a backpack in between the desk and the fan"
+      ]
+    },
+    "parse_method": "api",
+    "confidence": 0.95
+  },
+  {
+    "query_idx": 92,
+    "scene_id": "scene0580_00",
+    "original_query": "The door is one of the two doors, the one on the left, facing towards a bottle of water",
+    "object_id": "25",
+    "Before_parsed_object_name": "door",
+    "easy_or_hard": "easy",
+    "dep_or_indep": "dep",
+    "step1_parsing": {
+      "target_class": "door",
+      "attributes": [],
+      "conditions": [
+        "it's one of two doors",
+        "it's the one on the left",
+        "it's facing towards a bottle of water"
+      ],
+      "scene_feature": "The scene contains two doors and a bottle of water.",
+      "visual_query": [
+        "An image of the left door among two doors facing towards a bottle of water"
+      ]
+    },
+    "parse_method": "api",
+    "confidence": 0.95
+  },
+  {
+    "query_idx": 93,
+    "scene_id": "scene0552_00",
+    "original_query": "The table next to the copier.",
+    "object_id": "11",
+    "Before_parsed_object_name": "table",
+    "easy_or_hard": "hard",
+    "dep_or_indep": "indep",
+    "step1_parsing": {
+      "target_class": "table",
+      "attributes": [],
+      "conditions": [
+        "it's next to the copier"
+      ],
+      "scene_feature": "The scene contains a table positioned next to a copier.",
+      "visual_query": [
+        "An image of a table next to the copier"
+      ]
+    },
+    "parse_method": "api",
+    "confidence": 0.95
+  },
+  {
+    "query_idx": 94,
+    "scene_id": "scene0607_00",
+    "original_query": "facing the sinks, choose the one on the right",
+    "object_id": "16",
+    "Before_parsed_object_name": "sink",
+    "easy_or_hard": "easy",
+    "dep_or_indep": "dep",
+    "step1_parsing": {
+      "target_class": "sink",
+      "attributes": [],
+      "conditions": [
+        "it's on the right when facing the sinks"
+      ],
+      "scene_feature": "The scene contains multiple sinks arranged side by side.",
+      "visual_query": [
+        "An image of the sink on the right when facing the sinks"
+      ]
+    },
+    "parse_method": "api",
+    "confidence": 0.95
+  },
+  {
+    "query_idx": 95,
+    "scene_id": "scene0598_00",
+    "original_query": "The smaller window near the shutters.",
+    "object_id": "18",
+    "Before_parsed_object_name": "window",
+    "easy_or_hard": "easy",
+    "dep_or_indep": "indep",
+    "step1_parsing": {
+      "target_class": "smaller window",
+      "attributes": [
+        "it's smaller"
+      ],
+      "conditions": [
+        "it's near the shutters"
+      ],
+      "scene_feature": "The scene contains a window and shutters.",
+      "visual_query": [
+        "An image of the smaller window near the shutters"
+      ]
+    },
+    "parse_method": "api",
+    "confidence": 0.95
+  },
+  {
+    "query_idx": 96,
+    "scene_id": "scene0697_00",
+    "original_query": "The taller dresser with a TV on it.",
+    "object_id": "10",
+    "Before_parsed_object_name": "dresser",
+    "easy_or_hard": "easy",
+    "dep_or_indep": "dep",
+    "step1_parsing": {
+      "target_class": "taller dresser",
+      "attributes": [
+        "it's taller"
+      ],
+      "conditions": [
+        "it has a TV on it"
+      ],
+      "scene_feature": "The scene contains a taller dresser with a TV on it.",
+      "visual_query": [
+        "An image of a taller dresser with a TV on it"
+      ]
+    },
+    "parse_method": "api",
+    "confidence": 0.95
+  },
+  {
+    "query_idx": 97,
+    "scene_id": "scene0645_00",
+    "original_query": "The correct trash can is NOT in the bathroom.",
+    "object_id": "29",
+    "Before_parsed_object_name": "trash can",
+    "easy_or_hard": "easy",
+    "dep_or_indep": "indep",
+    "step1_parsing": {
+      "target_class": "trash can",
+      "attributes": [],
+      "conditions": [
+        "it's NOT in the bathroom"
+      ],
+      "scene_feature": "The scene contains a trash can that is not located in the bathroom.",
+      "visual_query": [
+        "An image of a trash can not in the bathroom"
+      ]
+    },
+    "parse_method": "api",
+    "confidence": 0.95
+  },
+  {
+    "query_idx": 98,
+    "scene_id": "scene0553_00",
+    "original_query": "WHITE ITEM, RESTING ON TOP OF PAPER TOWEL DISPENSER, CLOSE TO THE DOOR.",
+    "object_id": "10",
+    "Before_parsed_object_name": "toilet paper",
+    "easy_or_hard": "easy",
+    "dep_or_indep": "indep",
+    "step1_parsing": {
+      "target_class": "white item",
+      "attributes": [
+        "it's white"
+      ],
+      "conditions": [
+        "it's resting on top of a paper towel dispenser",
+        "it's close to the door"
+      ],
+      "scene_feature": "The scene contains a white item on a paper towel dispenser near a door.",
+      "visual_query": [
+        "An image of a white item resting on top of a paper towel dispenser close to the door"
+      ]
+    },
+    "parse_method": "api",
+    "confidence": 0.95
+  },
+  {
+    "query_idx": 99,
+    "scene_id": "scene0427_00",
+    "original_query": "Chair next to the whiteboard.",
+    "object_id": "6",
+    "Before_parsed_object_name": "chair",
+    "easy_or_hard": "hard",
+    "dep_or_indep": "indep",
+    "step1_parsing": {
+      "target_class": "chair",
+      "attributes": [],
+      "conditions": [
+        "it's next to the whiteboard"
+      ],
+      "scene_feature": "The scene contains a chair positioned next to a whiteboard.",
+      "visual_query": [
+        "An image of a chair next to the whiteboard"
+      ]
+    },
+    "parse_method": "api",
+    "confidence": 0.95
+  },
+  {
+    "query_idx": 100,
+    "scene_id": "scene0011_00",
+    "original_query": "refrigerator directly on the left side of the TV",
+    "object_id": "20",
+    "Before_parsed_object_name": "cabinet",
+    "easy_or_hard": "easy",
+    "dep_or_indep": "indep",
+    "step1_parsing": {
+      "target_class": "refrigerator",
+      "attributes": [],
+      "conditions": [
+        "it's directly on the left side of the TV"
+      ],
+      "scene_feature": "The scene contains a refrigerator and a TV.",
+      "visual_query": [
+        "An image of a refrigerator directly on the left side of the TV"
+      ]
+    },
+    "parse_method": "api",
+    "confidence": 0.95
+  },
+  {
+    "query_idx": 101,
+    "scene_id": "scene0086_00",
+    "original_query": "the rail directly above the toilet, under the white box",
+    "object_id": "16",
+    "Before_parsed_object_name": "rail",
+    "easy_or_hard": "easy",
+    "dep_or_indep": "indep",
+    "step1_parsing": {
+      "target_class": "rail",
+      "attributes": [],
+      "conditions": [
+        "it's directly above the toilet",
+        "it's under the white box"
+      ],
+      "scene_feature": "The scene contains a rail positioned above a toilet and below a white box.",
+      "visual_query": [
+        "An image of a rail directly above the toilet under the white box"
+      ]
+    },
+    "parse_method": "api",
+    "confidence": 0.95
+  },
+  {
+    "query_idx": 102,
+    "scene_id": "scene0686_00",
+    "original_query": "The bathroom stall with the toilet seat that is up.",
+    "object_id": "2",
+    "Before_parsed_object_name": "bathroom stall",
+    "easy_or_hard": "easy",
+    "dep_or_indep": "indep",
+    "step1_parsing": {
+      "target_class": "bathroom stall",
+      "attributes": [
+        "it has a toilet seat that is up"
+      ],
+      "conditions": [],
+      "scene_feature": "The scene contains a bathroom stall with a toilet seat that is up.",
+      "visual_query": [
+        "An image of a bathroom stall with the toilet seat that is up"
+      ]
+    },
+    "parse_method": "api",
+    "confidence": 0.95
+  },
+  {
+    "query_idx": 103,
+    "scene_id": "scene0648_00",
+    "original_query": "it is the chair closest to the exit doorway",
+    "object_id": "25",
+    "Before_parsed_object_name": "chair",
+    "easy_or_hard": "easy",
+    "dep_or_indep": "indep",
+    "step1_parsing": {
+      "target_class": "chair",
+      "attributes": [],
+      "conditions": [
+        "it's closest to the exit doorway"
+      ],
+      "scene_feature": "The scene contains a chair and an exit doorway.",
+      "visual_query": [
+        "An image of the chair closest to the exit doorway"
+      ]
+    },
+    "parse_method": "api",
+    "confidence": 0.95
+  },
+  {
+    "query_idx": 104,
+    "scene_id": "scene0643_00",
+    "original_query": "The calendar is on the right side of the monitor",
+    "object_id": "27",
+    "Before_parsed_object_name": "book",
+    "easy_or_hard": "hard",
+    "dep_or_indep": "indep",
+    "step1_parsing": {
+      "target_class": "calendar",
+      "attributes": [],
+      "conditions": [
+        "it's on the right side of the monitor"
+      ],
+      "scene_feature": "The scene contains a calendar and a monitor.",
+      "visual_query": [
+        "An image of a calendar on the right side of the monitor"
+      ]
+    },
+    "parse_method": "api",
+    "confidence": 0.95
+  },
+  {
+    "query_idx": 105,
+    "scene_id": "scene0357_00",
+    "original_query": "the larger green box underneath the smaller green box",
+    "object_id": "0",
+    "Before_parsed_object_name": "box",
+    "easy_or_hard": "easy",
+    "dep_or_indep": "indep",
+    "step1_parsing": {
+      "target_class": "larger green box",
+      "attributes": [
+        "it's larger",
+        "it's green"
+      ],
+      "conditions": [
+        "it's underneath the smaller green box"
+      ],
+      "scene_feature": "The scene contains a larger green box positioned underneath a smaller green box.",
+      "visual_query": [
+        "An image of a larger green box underneath a smaller green box"
+      ]
+    },
+    "parse_method": "api",
+    "confidence": 0.95
+  },
+  {
+    "query_idx": 106,
+    "scene_id": "scene0663_00",
+    "original_query": "The desk closest to the window.",
+    "object_id": "3",
+    "Before_parsed_object_name": "desk",
+    "easy_or_hard": "easy",
+    "dep_or_indep": "indep",
+    "step1_parsing": {
+      "target_class": "desk",
+      "attributes": [],
+      "conditions": [
+        "it's closest to the window"
+      ],
+      "scene_feature": "The scene contains a desk and a window.",
+      "visual_query": [
+        "An image of the desk closest to the window"
+      ]
+    },
+    "parse_method": "api",
+    "confidence": 0.95
+  },
+  {
+    "query_idx": 107,
+    "scene_id": "scene0653_00",
+    "original_query": "the desk with only a vertically placed monitor and a large white box on it. there is no backpack on the desk.",
+    "object_id": "16",
+    "Before_parsed_object_name": "desk",
+    "easy_or_hard": "hard",
+    "dep_or_indep": "dep",
+    "step1_parsing": {
+      "target_class": "desk",
+      "attributes": [
+        "it has a vertically placed monitor on it",
+        "it has a large white box on it"
+      ],
+      "conditions": [
+        "there is no backpack on the desk"
+      ],
+      "scene_feature": "The scene contains a desk with a vertically placed monitor and a large white box on it.",
+      "visual_query": [
+        "An image of a desk with a vertically placed monitor and a large white box on it and no backpack"
+      ]
+    },
+    "parse_method": "api",
+    "confidence": 0.95
+  },
+  {
+    "query_idx": 108,
+    "scene_id": "scene0050_00",
+    "original_query": "The laptop by the chair with the floral pattern",
+    "object_id": "28",
+    "Before_parsed_object_name": "laptop",
+    "easy_or_hard": "easy",
+    "dep_or_indep": "indep",
+    "step1_parsing": {
+      "target_class": "laptop",
+      "attributes": [],
+      "conditions": [
+        "it's by the chair with the floral pattern"
+      ],
+      "scene_feature": "The scene contains a laptop positioned by a chair with a floral pattern.",
+      "visual_query": [
+        "An image of a laptop by the chair with the floral pattern"
+      ]
+    },
+    "parse_method": "api",
+    "confidence": 0.95
+  },
+  {
+    "query_idx": 109,
+    "scene_id": "scene0583_00",
+    "original_query": "The door along the wall WITH the open door (it is not the open door)",
+    "object_id": "12",
+    "Before_parsed_object_name": "door",
+    "easy_or_hard": "hard",
+    "dep_or_indep": "indep",
+    "step1_parsing": {
+      "target_class": "door",
+      "attributes": [],
+      "conditions": [
+        "it's along the wall with the open door",
+        "it's not the open door"
+      ],
+      "scene_feature": "The scene contains a wall with an open door and another door along the same wall.",
+      "visual_query": [
+        "An image of a door along the wall with an open door, which is not the open door itself"
+      ]
+    },
+    "parse_method": "api",
+    "confidence": 0.95
+  },
+  {
+    "query_idx": 110,
+    "scene_id": "scene0251_00",
+    "original_query": "Facing the chairs, this is the one on the left.",
+    "object_id": "6",
+    "Before_parsed_object_name": "chair",
+    "easy_or_hard": "easy",
+    "dep_or_indep": "dep",
+    "step1_parsing": {
+      "target_class": "chair",
+      "attributes": [],
+      "conditions": [
+        "it's facing the chairs",
+        "it's the one on the left"
+      ],
+      "scene_feature": "The scene contains chairs arranged facing each other.",
+      "visual_query": [
+        "An image of the chair on the left facing the chairs"
+      ]
+    },
+    "parse_method": "api",
+    "confidence": 0.95
+  },
+  {
+    "query_idx": 111,
+    "scene_id": "scene0307_00",
+    "original_query": "The sink closest to the washing machine.",
+    "object_id": "4",
+    "Before_parsed_object_name": "sink",
+    "easy_or_hard": "easy",
+    "dep_or_indep": "indep",
+    "step1_parsing": {
+      "target_class": "sink",
+      "attributes": [],
+      "conditions": [
+        "it's closest to the washing machine"
+      ],
+      "scene_feature": "The scene contains a sink and a washing machine.",
+      "visual_query": [
+        "An image of the sink closest to the washing machine"
+      ]
+    },
+    "parse_method": "api",
+    "confidence": 0.95
+  },
+  {
+    "query_idx": 112,
+    "scene_id": "scene0086_00",
+    "original_query": "middle of the bar directly above the toilet flushing part",
+    "object_id": "16",
+    "Before_parsed_object_name": "rail",
+    "easy_or_hard": "easy",
+    "dep_or_indep": "indep",
+    "step1_parsing": {
+      "target_class": "bar",
+      "attributes": [],
+      "conditions": [
+        "it's in the middle",
+        "it's directly above the toilet flushing part"
+      ],
+      "scene_feature": "The scene contains a bar positioned above a toilet flushing part.",
+      "visual_query": [
+        "An image of the middle of the bar directly above the toilet flushing part"
+      ]
+    },
+    "parse_method": "api",
+    "confidence": 0.95
+  },
+  {
+    "query_idx": 113,
+    "scene_id": "scene0030_00",
+    "original_query": "When facing the three windows, you need to choose the one all the way to the left",
+    "object_id": "26",
+    "Before_parsed_object_name": "window",
+    "easy_or_hard": "hard",
+    "dep_or_indep": "dep",
+    "step1_parsing": {
+      "target_class": "window",
+      "attributes": [],
+      "conditions": [
+        "it's all the way to the left when facing the three windows"
+      ],
+      "scene_feature": "The scene contains three windows.",
+      "visual_query": [
+        "An image of the leftmost window among three windows"
+      ]
+    },
+    "parse_method": "api",
+    "confidence": 0.95
+  },
+  {
+    "query_idx": 114,
+    "scene_id": "scene0518_00",
+    "original_query": "large cabinet that is NOT above the desk",
+    "object_id": "13",
+    "Before_parsed_object_name": "cabinet",
+    "easy_or_hard": "easy",
+    "dep_or_indep": "indep",
+    "step1_parsing": {
+      "target_class": "large cabinet",
+      "attributes": [
+        "it's large"
+      ],
+      "conditions": [
+        "it's NOT above the desk"
+      ],
+      "scene_feature": "The scene contains a large cabinet and a desk.",
+      "visual_query": [
+        "An image of a large cabinet that is not above the desk"
+      ]
+    },
+    "parse_method": "api",
+    "confidence": 0.95
+  },
+  {
+    "query_idx": 115,
+    "scene_id": "scene0565_00",
+    "original_query": "It is the door located in the corner of the room next to the long table.",
+    "object_id": "19",
+    "Before_parsed_object_name": "door",
+    "easy_or_hard": "easy",
+    "dep_or_indep": "indep",
+    "step1_parsing": {
+      "target_class": "door",
+      "attributes": [],
+      "conditions": [
+        "it's located in the corner of the room",
+        "it's next to the long table"
+      ],
+      "scene_feature": "The scene contains a door in the corner of a room next to a long table.",
+      "visual_query": [
+        "An image of a door in the corner of the room next to a long table"
+      ]
+    },
+    "parse_method": "api",
+    "confidence": 0.95
+  },
+  {
+    "query_idx": 116,
+    "scene_id": "scene0474_00",
+    "original_query": "The monitor that is the only one on the side of the room without the man.",
+    "object_id": "41",
+    "Before_parsed_object_name": "monitor",
+    "easy_or_hard": "hard",
+    "dep_or_indep": "indep",
+    "step1_parsing": {
+      "target_class": "monitor",
+      "attributes": [],
+      "conditions": [
+        "it's the only one on the side of the room without the man"
+      ],
+      "scene_feature": "The scene contains a monitor on one side of the room and a man on the other side.",
+      "visual_query": [
+        "An image of the only monitor on the side of the room without the man"
+      ]
+    },
+    "parse_method": "api",
+    "confidence": 0.95
+  },
+  {
+    "query_idx": 117,
+    "scene_id": "scene0608_00",
+    "original_query": "The plant above the TV",
+    "object_id": "14",
+    "Before_parsed_object_name": "plant",
+    "easy_or_hard": "hard",
+    "dep_or_indep": "dep",
+    "step1_parsing": {
+      "target_class": "plant",
+      "attributes": [],
+      "conditions": [
+        "it's above the TV"
+      ],
+      "scene_feature": "The scene contains a plant positioned above a TV.",
+      "visual_query": [
+        "An image of a plant above the TV"
+      ]
+    },
+    "parse_method": "api",
+    "confidence": 0.95
+  },
+  {
+    "query_idx": 118,
+    "scene_id": "scene0591_00",
+    "original_query": "Facing the plants, the plant on the right.",
+    "object_id": "26",
+    "Before_parsed_object_name": "plant",
+    "easy_or_hard": "easy",
+    "dep_or_indep": "dep",
+    "step1_parsing": {
+      "target_class": "plant",
+      "attributes": [],
+      "conditions": [
+        "it's facing the plants",
+        "it's the plant on the right"
+      ],
+      "scene_feature": "The scene contains plants.",
+      "visual_query": [
+        "An image of the plant on the right facing the plants"
+      ]
+    },
+    "parse_method": "api",
+    "confidence": 0.95
+  },
+  {
+    "query_idx": 119,
+    "scene_id": "scene0568_00",
+    "original_query": "When facing the play carpet, it's the chair to the left not in the corner.",
+    "object_id": "0",
+    "Before_parsed_object_name": "chair",
+    "easy_or_hard": "hard",
+    "dep_or_indep": "dep",
+    "step1_parsing": {
+      "target_class": "chair",
+      "attributes": [],
+      "conditions": [
+        "it's to the left when facing the play carpet",
+        "it's not in the corner"
+      ],
+      "scene_feature": "The scene contains a play carpet and a chair.",
+      "visual_query": [
+        "An image of a chair to the left of the play carpet not in the corner"
+      ]
+    },
+    "parse_method": "api",
+    "confidence": 0.95
+  },
+  {
+    "query_idx": 120,
+    "scene_id": "scene0693_00",
+    "original_query": "The soap dish on the left side of the sink",
+    "object_id": "18",
+    "Before_parsed_object_name": "soap dish",
+    "easy_or_hard": "easy",
+    "dep_or_indep": "dep",
+    "step1_parsing": {
+      "target_class": "soap dish",
+      "attributes": [],
+      "conditions": [
+        "it's on the left side of the sink"
+      ],
+      "scene_feature": "The scene contains a soap dish positioned on the left side of a sink.",
+      "visual_query": [
+        "An image of a soap dish on the left side of the sink"
+      ]
+    },
+    "parse_method": "api",
+    "confidence": 0.95
+  },
+  {
+    "query_idx": 121,
+    "scene_id": "scene0643_00",
+    "original_query": "The tall set of white shelves, it's behind the opened door, and on the left of the desk with a green bottle.",
+    "object_id": "38",
+    "Before_parsed_object_name": "shelf",
+    "easy_or_hard": "hard",
+    "dep_or_indep": "indep",
+    "step1_parsing": {
+      "target_class": "tall white shelves",
+      "attributes": [
+        "it's tall",
+        "it's white"
+      ],
+      "conditions": [
+        "it's behind the opened door",
+        "it's on the left of the desk with a green bottle"
+      ],
+      "scene_feature": "The scene contains a tall set of white shelves positioned behind an opened door and to the left of a desk with a green bottle.",
+      "visual_query": [
+        "An image of a tall set of white shelves behind an opened door and on the left of a desk with a green bottle"
+      ]
+    },
+    "parse_method": "api",
+    "confidence": 0.95
+  },
+  {
+    "query_idx": 122,
+    "scene_id": "scene0665_00",
+    "original_query": "The round table leaning against the red railing",
+    "object_id": "19",
+    "Before_parsed_object_name": "table",
+    "easy_or_hard": "hard",
+    "dep_or_indep": "indep",
+    "step1_parsing": {
+      "target_class": "round table",
+      "attributes": [
+        "it's round"
+      ],
+      "conditions": [
+        "it's leaning against the red railing"
+      ],
+      "scene_feature": "The scene contains a round table leaning against a red railing.",
+      "visual_query": [
+        "An image of a round table leaning against a red railing"
+      ]
+    },
+    "parse_method": "api",
+    "confidence": 0.95
+  },
+  {
+    "query_idx": 123,
+    "scene_id": "scene0025_00",
+    "original_query": "The couch with only a pillow.",
+    "object_id": "4",
+    "Before_parsed_object_name": "couch",
+    "easy_or_hard": "easy",
+    "dep_or_indep": "indep",
+    "step1_parsing": {
+      "target_class": "couch",
+      "attributes": [
+        "it has only a pillow"
+      ],
+      "conditions": [],
+      "scene_feature": "The scene contains a couch with a pillow.",
+      "visual_query": [
+        "An image of a couch with only a pillow"
+      ]
+    },
+    "parse_method": "api",
+    "confidence": 0.95
+  },
+  {
+    "query_idx": 124,
+    "scene_id": "scene0221_00",
+    "original_query": "Looking at the beds head on, the bag nearest to the bed on the left.",
+    "object_id": "19",
+    "Before_parsed_object_name": "bag",
+    "easy_or_hard": "hard",
+    "dep_or_indep": "dep",
+    "step1_parsing": {
+      "target_class": "bag",
+      "attributes": [],
+      "conditions": [
+        "it's nearest to the bed on the left",
+        "viewed head-on from the perspective of the beds"
+      ],
+      "scene_feature": "The scene contains beds and a bag.",
+      "visual_query": [
+        "An image of the bag nearest to the left bed from a head-on view of the beds"
+      ]
+    },
+    "parse_method": "api",
+    "confidence": 0.95
+  },
+  {
+    "query_idx": 125,
+    "scene_id": "scene0648_00",
+    "original_query": "Looking at the wooden desk with a green calculator, there two books on the shelf, select the one on the right side of the red book.",
+    "object_id": "6",
+    "Before_parsed_object_name": "book",
+    "easy_or_hard": "easy",
+    "dep_or_indep": "dep",
+    "step1_parsing": {
+      "target_class": "book",
+      "attributes": [],
+      "conditions": [
+        "it's on the shelf",
+        "it's on the right side of the red book"
+      ],
+      "scene_feature": "The scene contains a wooden desk with a green calculator and a shelf with two books, one of which is red.",
+      "visual_query": [
+        "An image of a book on the right side of a red book on a shelf with a wooden desk and green calculator"
+      ]
+    },
+    "parse_method": "api",
+    "confidence": 0.95
+  },
+  {
+    "query_idx": 126,
+    "scene_id": "scene0608_00",
+    "original_query": "the ottoman in front of, and closest to the sofa with two pillows",
+    "object_id": "9",
+    "Before_parsed_object_name": "ottoman",
+    "easy_or_hard": "easy",
+    "dep_or_indep": "indep",
+    "step1_parsing": {
+      "target_class": "ottoman",
+      "attributes": [],
+      "conditions": [
+        "it's in front of the sofa with two pillows",
+        "it's closest to the sofa with two pillows"
+      ],
+      "scene_feature": "The scene contains an ottoman positioned in front of a sofa with two pillows.",
+      "visual_query": [
+        "An image of the ottoman in front of and closest to the sofa with two pillows"
+      ]
+    },
+    "parse_method": "api",
+    "confidence": 0.95
+  },
+  {
+    "query_idx": 127,
+    "scene_id": "scene0203_00",
+    "original_query": "window with a white frame, by the shoes",
+    "object_id": "8",
+    "Before_parsed_object_name": "window",
+    "easy_or_hard": "hard",
+    "dep_or_indep": "indep",
+    "step1_parsing": {
+      "target_class": "window with white frame",
+      "attributes": [
+        "it has a white frame"
+      ],
+      "conditions": [
+        "it's by the shoes"
+      ],
+      "scene_feature": "The scene contains a window with a white frame positioned near shoes.",
+      "visual_query": [
+        "An image of a window with a white frame by the shoes"
+      ]
+    },
+    "parse_method": "api",
+    "confidence": 0.95
+  },
+  {
+    "query_idx": 128,
+    "scene_id": "scene0081_00",
+    "original_query": "The small blue couch that is on the end.",
+    "object_id": "8",
+    "Before_parsed_object_name": "couch",
+    "easy_or_hard": "hard",
+    "dep_or_indep": "indep",
+    "step1_parsing": {
+      "target_class": "small blue couch",
+      "attributes": [
+        "it's small",
+        "it's blue"
+      ],
+      "conditions": [
+        "it's on the end"
+      ],
+      "scene_feature": "The scene contains a small blue couch positioned on the end.",
+      "visual_query": [
+        "An image of a small blue couch on the end"
+      ]
+    },
+    "parse_method": "api",
+    "confidence": 0.95
+  },
+  {
+    "query_idx": 129,
+    "scene_id": "scene0651_00",
+    "original_query": "the chair closest to the kitchen",
+    "object_id": "8",
+    "Before_parsed_object_name": "chair",
+    "easy_or_hard": "hard",
+    "dep_or_indep": "indep",
+    "step1_parsing": {
+      "target_class": "chair",
+      "attributes": [],
+      "conditions": [
+        "it's closest to the kitchen"
+      ],
+      "scene_feature": "The scene contains a chair positioned closest to the kitchen.",
+      "visual_query": [
+        "An image of the chair closest to the kitchen"
+      ]
+    },
+    "parse_method": "api",
+    "confidence": 0.95
+  },
+  {
+    "query_idx": 130,
+    "scene_id": "scene0427_00",
+    "original_query": "Facing the door, the bottom left chair.",
+    "object_id": "4",
+    "Before_parsed_object_name": "chair",
+    "easy_or_hard": "hard",
+    "dep_or_indep": "dep",
+    "step1_parsing": {
+      "target_class": "chair",
+      "attributes": [],
+      "conditions": [
+        "it's facing the door",
+        "it's the bottom left chair"
+      ],
+      "scene_feature": "The scene contains a chair facing the door.",
+      "visual_query": [
+        "An image of the bottom left chair facing the door"
+      ]
+    },
+    "parse_method": "api",
+    "confidence": 0.95
+  },
+  {
+    "query_idx": 131,
+    "scene_id": "scene0187_00",
+    "original_query": "the table in front of the chair with a circular stand",
+    "object_id": "9",
+    "Before_parsed_object_name": "coffee table",
+    "easy_or_hard": "easy",
+    "dep_or_indep": "dep",
+    "step1_parsing": {
+      "target_class": "table",
+      "attributes": [],
+      "conditions": [
+        "it's in front of the chair",
+        "the chair has a circular stand"
+      ],
+      "scene_feature": "The scene contains a table positioned in front of a chair with a circular stand.",
+      "visual_query": [
+        "An image of the table in front of the chair with a circular stand"
+      ]
+    },
+    "parse_method": "api",
+    "confidence": 0.95
+  },
+  {
+    "query_idx": 132,
+    "scene_id": "scene0221_00",
+    "original_query": "it is the pillow on the bed with a laptop, it's the back and right one.",
+    "object_id": "41",
+    "Before_parsed_object_name": "pillow",
+    "easy_or_hard": "hard",
+    "dep_or_indep": "dep",
+    "step1_parsing": {
+      "target_class": "pillow",
+      "attributes": [],
+      "conditions": [
+        "it's on the bed with a laptop",
+        "it's the back and right one"
+      ],
+      "scene_feature": "The scene contains a bed with a laptop and pillows.",
+      "visual_query": [
+        "An image of the back and right pillow on the bed with a laptop"
+      ]
+    },
+    "parse_method": "api",
+    "confidence": 0.95
+  },
+  {
+    "query_idx": 133,
+    "scene_id": "scene0648_00",
+    "original_query": "the dark shelf above the bed with red clothes.",
+    "object_id": "23",
+    "Before_parsed_object_name": "shelf",
+    "easy_or_hard": "hard",
+    "dep_or_indep": "indep",
+    "step1_parsing": {
+      "target_class": "dark shelf",
+      "attributes": [
+        "it's dark"
+      ],
+      "conditions": [
+        "it's above the bed",
+        "it has red clothes"
+      ],
+      "scene_feature": "The scene contains a dark shelf above a bed with red clothes.",
+      "visual_query": [
+        "An image of a dark shelf above the bed with red clothes"
+      ]
+    },
+    "parse_method": "api",
+    "confidence": 0.95
+  },
+  {
+    "query_idx": 134,
+    "scene_id": "scene0357_00",
+    "original_query": "The box that is higher.",
+    "object_id": "1",
+    "Before_parsed_object_name": "box",
+    "easy_or_hard": "easy",
+    "dep_or_indep": "indep",
+    "step1_parsing": {
+      "target_class": "box",
+      "attributes": [],
+      "conditions": [
+        "it is higher"
+      ],
+      "scene_feature": "The scene contains a box that is higher.",
+      "visual_query": [
+        "An image of the box that is higher"
+      ]
+    },
+    "parse_method": "api",
+    "confidence": 0.95
+  },
+  {
+    "query_idx": 135,
+    "scene_id": "scene0663_00",
+    "original_query": "Choose the monitor on the desk with two monitors. It's the left one closest to the window",
+    "object_id": "10",
+    "Before_parsed_object_name": "monitor",
+    "easy_or_hard": "hard",
+    "dep_or_indep": "indep",
+    "step1_parsing": {
+      "target_class": "monitor",
+      "attributes": [],
+      "conditions": [
+        "it's on the desk with two monitors",
+        "it's the left one",
+        "it's closest to the window"
+      ],
+      "scene_feature": "The scene contains a desk with two monitors, one of which is positioned closest to a window.",
+      "visual_query": [
+        "An image of the left monitor on the desk with two monitors closest to the window"
+      ]
+    },
+    "parse_method": "api",
+    "confidence": 0.95
+  },
+  {
+    "query_idx": 136,
+    "scene_id": "scene0050_00",
+    "original_query": "if facing the doors, the one on your left",
+    "object_id": "9",
+    "Before_parsed_object_name": "door",
+    "easy_or_hard": "easy",
+    "dep_or_indep": "dep",
+    "step1_parsing": {
+      "target_class": "door",
+      "attributes": [],
+      "conditions": [
+        "it's on your left when facing the doors"
+      ],
+      "scene_feature": "The scene contains multiple doors.",
+      "visual_query": [
+        "An image of the door on the left when facing the doors"
+      ]
+    },
+    "parse_method": "api",
+    "confidence": 0.95
+  },
+  {
+    "query_idx": 137,
+    "scene_id": "scene0644_00",
+    "original_query": "When facing the wall with two white boards, so that the door is at your right, select the whiteboard on the right",
+    "object_id": "35",
+    "Before_parsed_object_name": "whiteboard",
+    "easy_or_hard": "hard",
+    "dep_or_indep": "dep",
+    "step1_parsing": {
+      "target_class": "whiteboard",
+      "attributes": [],
+      "conditions": [
+        "it's on the right when facing the wall with two white boards",
+        "the door is at your right"
+      ],
+      "scene_feature": "The scene contains a wall with two white boards and a door.",
+      "visual_query": [
+        "An image of the right whiteboard on a wall with two white boards and a door on the right"
+      ]
+    },
+    "parse_method": "api",
+    "confidence": 0.95
+  },
+  {
+    "query_idx": 138,
+    "scene_id": "scene0353_00",
+    "original_query": "the white book behind the laptop. on the left is a calculator",
+    "object_id": "35",
+    "Before_parsed_object_name": "book",
+    "easy_or_hard": "hard",
+    "dep_or_indep": "indep",
+    "step1_parsing": {
+      "target_class": "white book",
+      "attributes": [
+        "it's white"
+      ],
+      "conditions": [
+        "it's behind the laptop",
+        "on the left is a calculator"
+      ],
+      "scene_feature": "The scene contains a white book positioned behind a laptop, with a calculator on the left.",
+      "visual_query": [
+        "An image of a white book behind the laptop with a calculator on the left"
+      ]
+    },
+    "parse_method": "api",
+    "confidence": 0.95
+  },
+  {
+    "query_idx": 139,
+    "scene_id": "scene0351_00",
+    "original_query": "the keyboard that is NOT in front of the whiteboard.",
+    "object_id": "18",
+    "Before_parsed_object_name": "keyboard",
+    "easy_or_hard": "easy",
+    "dep_or_indep": "dep",
+    "step1_parsing": {
+      "target_class": "keyboard",
+      "attributes": [],
+      "conditions": [
+        "it is NOT in front of the whiteboard"
+      ],
+      "scene_feature": "The scene contains a keyboard and a whiteboard.",
+      "visual_query": [
+        "An image of a keyboard that is not in front of the whiteboard"
+      ]
+    },
+    "parse_method": "api",
+    "confidence": 0.95
+  },
+  {
+    "query_idx": 140,
+    "scene_id": "scene0357_00",
+    "original_query": "the box stacked on top",
+    "object_id": "1",
+    "Before_parsed_object_name": "box",
+    "easy_or_hard": "easy",
+    "dep_or_indep": "indep",
+    "step1_parsing": {
+      "target_class": "box",
+      "attributes": [],
+      "conditions": [
+        "it's stacked on top"
+      ],
+      "scene_feature": "The scene contains a box stacked on top.",
+      "visual_query": [
+        "An image of a box stacked on top"
+      ]
+    },
+    "parse_method": "api",
+    "confidence": 0.95
+  },
+  {
+    "query_idx": 141,
+    "scene_id": "scene0077_00",
+    "original_query": "the door directly opposite the window",
+    "object_id": "9",
+    "Before_parsed_object_name": "door",
+    "easy_or_hard": "easy",
+    "dep_or_indep": "indep",
+    "step1_parsing": {
+      "target_class": "door",
+      "attributes": [],
+      "conditions": [
+        "it's directly opposite the window"
+      ],
+      "scene_feature": "The scene contains a door and a window.",
+      "visual_query": [
+        "An image of a door directly opposite the window"
+      ]
+    },
+    "parse_method": "api",
+    "confidence": 0.95
+  },
+  {
+    "query_idx": 142,
+    "scene_id": "scene0278_00",
+    "original_query": "the white trash can closest to the copier.",
+    "object_id": "4",
+    "Before_parsed_object_name": "trash can",
+    "easy_or_hard": "easy",
+    "dep_or_indep": "indep",
+    "step1_parsing": {
+      "target_class": "white trash can",
+      "attributes": [
+        "it's white"
+      ],
+      "conditions": [
+        "it's closest to the copier"
+      ],
+      "scene_feature": "The scene contains a white trash can and a copier.",
+      "visual_query": [
+        "An image of the white trash can closest to the copier"
+      ]
+    },
+    "parse_method": "api",
+    "confidence": 0.95
+  },
+  {
+    "query_idx": 143,
+    "scene_id": "scene0699_00",
+    "original_query": "Choose the pillow closest to the window.",
+    "object_id": "25",
+    "Before_parsed_object_name": "pillow",
+    "easy_or_hard": "easy",
+    "dep_or_indep": "indep",
+    "step1_parsing": {
+      "target_class": "pillow",
+      "attributes": [],
+      "conditions": [
+        "it's closest to the window"
+      ],
+      "scene_feature": "The scene contains a pillow closest to a window.",
+      "visual_query": [
+        "An image of the pillow closest to the window"
+      ]
+    },
+    "parse_method": "api",
+    "confidence": 0.95
+  },
+  {
+    "query_idx": 144,
+    "scene_id": "scene0606_00",
+    "original_query": "The container is located on the floor under the counter with a toaster and microwave, positioned on the right of stack of white plastic drawers.",
+    "object_id": "30",
+    "Before_parsed_object_name": "storage bin",
+    "easy_or_hard": "hard",
+    "dep_or_indep": "dep",
+    "step1_parsing": {
+      "target_class": "container",
+      "attributes": [],
+      "conditions": [
+        "it's located on the floor",
+        "it's under the counter with a toaster and microwave",
+        "it's positioned on the right of stack of white plastic drawers"
+      ],
+      "scene_feature": "The scene contains a counter with a toaster and microwave, and a stack of white plastic drawers.",
+      "visual_query": [
+        "An image of a container on the floor under the counter with toaster and microwave, positioned on the right of a stack of white plastic drawers"
+      ]
+    },
+    "parse_method": "api",
+    "confidence": 0.95
+  },
+  {
+    "query_idx": 145,
+    "scene_id": "scene0474_00",
+    "original_query": "the window furthest from the door.",
+    "object_id": "36",
+    "Before_parsed_object_name": "window",
+    "easy_or_hard": "easy",
+    "dep_or_indep": "indep",
+    "step1_parsing": {
+      "target_class": "window",
+      "attributes": [],
+      "conditions": [
+        "it's furthest from the door"
+      ],
+      "scene_feature": "The scene contains a window and a door.",
+      "visual_query": [
+        "An image of the window furthest from the door"
+      ]
+    },
+    "parse_method": "api",
+    "confidence": 0.95
+  },
+  {
+    "query_idx": 146,
+    "scene_id": "scene0343_00",
+    "original_query": "I am shelves beside the yellow price tag.",
+    "object_id": "5",
+    "Before_parsed_object_name": "shelf",
+    "easy_or_hard": "easy",
+    "dep_or_indep": "indep",
+    "step1_parsing": {
+      "target_class": "shelves",
+      "attributes": [],
+      "conditions": [
+        "it's beside the yellow price tag"
+      ],
+      "scene_feature": "The scene contains shelves positioned beside a yellow price tag.",
+      "visual_query": [
+        "An image of shelves beside the yellow price tag"
+      ]
+    },
+    "parse_method": "api",
+    "confidence": 0.95
+  },
+  {
+    "query_idx": 147,
+    "scene_id": "scene0423_00",
+    "original_query": "It's the left armchair between the two closest to the table.",
+    "object_id": "3",
+    "Before_parsed_object_name": "armchair",
+    "easy_or_hard": "hard",
+    "dep_or_indep": "dep",
+    "step1_parsing": {
+      "target_class": "armchair",
+      "attributes": [],
+      "conditions": [
+        "it's the left one",
+        "it's between the two armchairs closest to the table"
+      ],
+      "scene_feature": "The scene contains armchairs positioned near a table.",
+      "visual_query": [
+        "An image of the left armchair between the two armchairs closest to the table"
+      ]
+    },
+    "parse_method": "api",
+    "confidence": 0.95
+  },
+  {
+    "query_idx": 148,
+    "scene_id": "scene0648_00",
+    "original_query": "the shelf above the desk and chair",
+    "object_id": "24",
+    "Before_parsed_object_name": "shelf",
+    "easy_or_hard": "hard",
+    "dep_or_indep": "indep",
+    "step1_parsing": {
+      "target_class": "shelf",
+      "attributes": [],
+      "conditions": [
+        "it's above the desk and chair"
+      ],
+      "scene_feature": "The scene contains a shelf positioned above a desk and a chair.",
+      "visual_query": [
+        "An image of a shelf above the desk and chair"
+      ]
+    },
+    "parse_method": "api",
+    "confidence": 0.95
+  },
+  {
+    "query_idx": 149,
+    "scene_id": "scene0329_00",
+    "original_query": "the white monitor on the desk with three monitors. The monitor on the far right, with its back facing the camera",
+    "object_id": "32",
+    "Before_parsed_object_name": "monitor",
+    "easy_or_hard": "hard",
+    "dep_or_indep": "indep",
+    "step1_parsing": {
+      "target_class": "white monitor",
+      "attributes": [
+        "it's white"
+      ],
+      "conditions": [
+        "it's on the desk with three monitors",
+        "it's on the far right",
+        "its back is facing the camera"
+      ],
+      "scene_feature": "The scene contains a desk with three monitors.",
+      "visual_query": [
+        "An image of a white monitor on the far right of a desk with three monitors, with its back facing the camera"
+      ]
+    },
+    "parse_method": "api",
+    "confidence": 0.95
+  },
+  {
+    "query_idx": 150,
+    "scene_id": "scene0251_00",
+    "original_query": "the door between grey trash can and two folding tables",
+    "object_id": "13",
+    "Before_parsed_object_name": "door",
+    "easy_or_hard": "hard",
+    "dep_or_indep": "indep",
+    "step1_parsing": {
+      "target_class": "door",
+      "attributes": [],
+      "conditions": [
+        "it's between a grey trash can and two folding tables"
+      ],
+      "scene_feature": "The scene contains a door positioned between a grey trash can and two folding tables.",
+      "visual_query": [
+        "An image of a door between a grey trash can and two folding tables"
+      ]
+    },
+    "parse_method": "api",
+    "confidence": 0.95
+  },
+  {
+    "query_idx": 151,
+    "scene_id": "scene0153_00",
+    "original_query": "The towel hanging on the shower curtain rod, on the left of the shower curtain.",
+    "object_id": "20",
+    "Before_parsed_object_name": "towel",
+    "easy_or_hard": "hard",
+    "dep_or_indep": "indep",
+    "step1_parsing": {
+      "target_class": "towel",
+      "attributes": [
+        "it's hanging"
+      ],
+      "conditions": [
+        "it's on the shower curtain rod",
+        "it's on the left of the shower curtain"
+      ],
+      "scene_feature": "The scene contains a shower curtain rod and a shower curtain.",
+      "visual_query": [
+        "An image of a towel hanging on the shower curtain rod on the left of the shower curtain"
+      ]
+    },
+    "parse_method": "api",
+    "confidence": 0.95
+  },
+  {
+    "query_idx": 152,
+    "scene_id": "scene0300_00",
+    "original_query": "The chair that is alone under the smaller tan table.",
+    "object_id": "9",
+    "Before_parsed_object_name": "chair",
+    "easy_or_hard": "hard",
+    "dep_or_indep": "indep",
+    "step1_parsing": {
+      "target_class": "chair",
+      "attributes": [],
+      "conditions": [
+        "it is alone",
+        "it is under the smaller tan table"
+      ],
+      "scene_feature": "The scene contains a chair positioned under a smaller tan table.",
+      "visual_query": [
+        "An image of a chair alone under the smaller tan table"
+      ]
+    },
+    "parse_method": "api",
+    "confidence": 0.95
+  },
+  {
+    "query_idx": 153,
+    "scene_id": "scene0169_00",
+    "original_query": "The cabinet on the left end of the long row of chairs.",
+    "object_id": "26",
+    "Before_parsed_object_name": "cabinet",
+    "easy_or_hard": "easy",
+    "dep_or_indep": "dep",
+    "step1_parsing": {
+      "target_class": "cabinet",
+      "attributes": [],
+      "conditions": [
+        "it's on the left end of the long row of chairs"
+      ],
+      "scene_feature": "The scene contains a long row of chairs with a cabinet at one end.",
+      "visual_query": [
+        "An image of a cabinet on the left end of a long row of chairs"
+      ]
+    },
+    "parse_method": "api",
+    "confidence": 0.95
+  },
+  {
+    "query_idx": 154,
+    "scene_id": "scene0699_00",
+    "original_query": "the pillow on the side near the kitchen table.",
+    "object_id": "26",
+    "Before_parsed_object_name": "pillow",
+    "easy_or_hard": "easy",
+    "dep_or_indep": "indep",
+    "step1_parsing": {
+      "target_class": "pillow",
+      "attributes": [],
+      "conditions": [
+        "it's on the side near the kitchen table"
+      ],
+      "scene_feature": "The scene contains a pillow positioned near a kitchen table.",
+      "visual_query": [
+        "An image of a pillow on the side near the kitchen table"
+      ]
+    },
+    "parse_method": "api",
+    "confidence": 0.95
+  },
+  {
+    "query_idx": 155,
+    "scene_id": "scene0030_00",
+    "original_query": "When facing the wall of bookshelves, choose the box to the left.",
+    "object_id": "18",
+    "Before_parsed_object_name": "bookshelf",
+    "easy_or_hard": "hard",
+    "dep_or_indep": "dep",
+    "step1_parsing": {
+      "target_class": "bookshelf",
+      "attributes": [],
+      "conditions": [
+        "it's to the left when facing the wall of bookshelves"
+      ],
+      "scene_feature": "The scene contains a wall of bookshelves and a bookshelf to the left when facing the wall.",
+      "visual_query": [
+        "An image of a bookshelf to the left when facing a wall of bookshelves"
+      ]
+    },
+    "parse_method": "api",
+    "confidence": 0.6
+  },
+  {
+    "query_idx": 156,
+    "scene_id": "scene0651_00",
+    "original_query": "Facing the refrigerator, the chair to the far right.",
+    "object_id": "9",
+    "Before_parsed_object_name": "chair",
+    "easy_or_hard": "hard",
+    "dep_or_indep": "dep",
+    "step1_parsing": {
+      "target_class": "chair",
+      "attributes": [],
+      "conditions": [
+        "it's facing the refrigerator",
+        "it's the chair to the far right"
+      ],
+      "scene_feature": "The scene contains a chair facing a refrigerator.",
+      "visual_query": [
+        "An image of the far right chair facing the refrigerator"
+      ]
+    },
+    "parse_method": "api",
+    "confidence": 0.95
+  },
+  {
+    "query_idx": 157,
+    "scene_id": "scene0146_00",
+    "original_query": "The longer rail on the left side of the toilet",
+    "object_id": "3",
+    "Before_parsed_object_name": "rail",
+    "easy_or_hard": "easy",
+    "dep_or_indep": "indep",
+    "step1_parsing": {
+      "target_class": "longer rail",
+      "attributes": [
+        "it's longer"
+      ],
+      "conditions": [
+        "it's on the left side of the toilet"
+      ],
+      "scene_feature": "The scene contains a toilet with a rail on its left side.",
+      "visual_query": [
+        "An image of the longer rail on the left side of the toilet"
+      ]
+    },
+    "parse_method": "api",
+    "confidence": 0.95
+  },
+  {
+    "query_idx": 158,
+    "scene_id": "scene0593_00",
+    "original_query": "Bottom cabinet with a printer next to the standing fan",
+    "object_id": "18",
+    "Before_parsed_object_name": "cabinet",
+    "easy_or_hard": "hard",
+    "dep_or_indep": "indep",
+    "step1_parsing": {
+      "target_class": "bottom cabinet",
+      "attributes": [],
+      "conditions": [
+        "it has a printer next to it",
+        "it's next to the standing fan"
+      ],
+      "scene_feature": "The scene contains a bottom cabinet with a printer next to it and a standing fan nearby.",
+      "visual_query": [
+        "An image of a bottom cabinet with a printer next to it and a standing fan"
+      ]
+    },
+    "parse_method": "api",
+    "confidence": 0.95
+  },
+  {
+    "query_idx": 159,
+    "scene_id": "scene0426_00",
+    "original_query": "If you watching tv the box is to the right.",
+    "object_id": "26",
+    "Before_parsed_object_name": "box",
+    "easy_or_hard": "hard",
+    "dep_or_indep": "dep",
+    "step1_parsing": {
+      "target_class": "box",
+      "attributes": [],
+      "conditions": [
+        "it's to the right of the tv"
+      ],
+      "scene_feature": "The scene contains a tv and a box.",
+      "visual_query": [
+        "An image of a box to the right of the tv"
+      ]
+    },
+    "parse_method": "api",
+    "confidence": 0.95
+  },
+  {
+    "query_idx": 160,
+    "scene_id": "scene0653_00",
+    "original_query": "The whiteboard that has a blue note on top.",
+    "object_id": "11",
+    "Before_parsed_object_name": "board",
+    "easy_or_hard": "easy",
+    "dep_or_indep": "indep",
+    "step1_parsing": {
+      "target_class": "whiteboard",
+      "attributes": [
+        "it's a whiteboard"
+      ],
+      "conditions": [
+        "it has a blue note on top"
+      ],
+      "scene_feature": "The scene contains a whiteboard with a blue note on top.",
+      "visual_query": [
+        "An image of a whiteboard with a blue note on top"
+      ]
+    },
+    "parse_method": "api",
+    "confidence": 0.95
+  },
+  {
+    "query_idx": 161,
+    "scene_id": "scene0645_00",
+    "original_query": "Mirror in the bathroom",
+    "object_id": "72",
+    "Before_parsed_object_name": "mirror",
+    "easy_or_hard": "easy",
+    "dep_or_indep": "indep",
+    "step1_parsing": {
+      "target_class": "mirror",
+      "attributes": [],
+      "conditions": [
+        "it's in the bathroom"
+      ],
+      "scene_feature": "The scene contains a mirror in the bathroom.",
+      "visual_query": [
+        "An image of a mirror in the bathroom"
+      ]
+    },
+    "parse_method": "api",
+    "confidence": 0.95
+  },
+  {
+    "query_idx": 162,
+    "scene_id": "scene0050_00",
+    "original_query": "The correct door does not have the couch infront of it and has vertical lines on it.",
+    "object_id": "10",
+    "Before_parsed_object_name": "door",
+    "easy_or_hard": "easy",
+    "dep_or_indep": "indep",
+    "step1_parsing": {
+      "target_class": "door",
+      "attributes": [
+        "it has vertical lines on it"
+      ],
+      "conditions": [
+        "it does not have the couch in front of it"
+      ],
+      "scene_feature": "The scene contains a door with vertical lines and a couch.",
+      "visual_query": [
+        "An image of a door with vertical lines that does not have a couch in front of it"
+      ]
+    },
+    "parse_method": "api",
+    "confidence": 0.95
+  },
+  {
+    "query_idx": 163,
+    "scene_id": "scene0084_00",
+    "original_query": "The middle option near the paper towels",
+    "object_id": "7",
+    "Before_parsed_object_name": "toilet paper",
+    "easy_or_hard": "hard",
+    "dep_or_indep": "indep",
+    "step1_parsing": {
+      "target_class": "option",
+      "attributes": [
+        "it's the middle option"
+      ],
+      "conditions": [
+        "it's near the paper towels"
+      ],
+      "scene_feature": "The scene contains an option positioned near paper towels.",
+      "visual_query": [
+        "An image of the middle option near the paper towels"
+      ]
+    },
+    "parse_method": "api",
+    "confidence": 0.95
+  },
+  {
+    "query_idx": 164,
+    "scene_id": "scene0685_00",
+    "original_query": "box in front of another",
+    "object_id": "16",
+    "Before_parsed_object_name": "box",
+    "easy_or_hard": "easy",
+    "dep_or_indep": "dep",
+    "step1_parsing": {
+      "target_class": "box",
+      "attributes": [],
+      "conditions": [
+        "it's in front of another box"
+      ],
+      "scene_feature": "The scene contains a box positioned in front of another box.",
+      "visual_query": [
+        "An image of a box in front of another box"
+      ]
+    },
+    "parse_method": "api",
+    "confidence": 0.95
+  },
+  {
+    "query_idx": 165,
+    "scene_id": "scene0643_00",
+    "original_query": "the book closest to the windows",
+    "object_id": "27",
+    "Before_parsed_object_name": "book",
+    "easy_or_hard": "hard",
+    "dep_or_indep": "indep",
+    "step1_parsing": {
+      "target_class": "book",
+      "attributes": [],
+      "conditions": [
+        "it's closest to the windows"
+      ],
+      "scene_feature": "The scene contains a book and windows.",
+      "visual_query": [
+        "An image of the book closest to the windows"
+      ]
+    },
+    "parse_method": "api",
+    "confidence": 0.95
+  },
+  {
+    "query_idx": 166,
+    "scene_id": "scene0077_00",
+    "original_query": "If facing the wall with the yellow page and mirror, its the door on the right.",
+    "object_id": "20",
+    "Before_parsed_object_name": "door",
+    "easy_or_hard": "easy",
+    "dep_or_indep": "dep",
+    "step1_parsing": {
+      "target_class": "door",
+      "attributes": [],
+      "conditions": [
+        "it's on the right when facing the wall with the yellow page and mirror"
+      ],
+      "scene_feature": "The scene contains a wall with a yellow page and a mirror.",
+      "visual_query": [
+        "An image of a door on the right when facing the wall with the yellow page and mirror"
+      ]
+    },
+    "parse_method": "api",
+    "confidence": 0.95
+  },
+  {
+    "query_idx": 167,
+    "scene_id": "scene0645_00",
+    "original_query": "Choose the frame over the bed closest to the window.",
+    "object_id": "57",
+    "Before_parsed_object_name": "picture",
+    "easy_or_hard": "easy",
+    "dep_or_indep": "indep",
+    "step1_parsing": {
+      "target_class": "frame",
+      "attributes": [],
+      "conditions": [
+        "it's over the bed",
+        "it's closest to the window"
+      ],
+      "scene_feature": "The scene contains a bed and a window, with a frame positioned over the bed.",
+      "visual_query": [
+        "An image of a frame over the bed closest to the window"
+      ]
+    },
+    "parse_method": "api",
+    "confidence": 0.95
+  },
+  {
+    "query_idx": 168,
+    "scene_id": "scene0063_00",
+    "original_query": "the microwave on the light brown desk",
+    "object_id": "3",
+    "Before_parsed_object_name": "microwave",
+    "easy_or_hard": "easy",
+    "dep_or_indep": "indep",
+    "step1_parsing": {
+      "target_class": "microwave",
+      "attributes": [],
+      "conditions": [
+        "it's on the light brown desk"
+      ],
+      "scene_feature": "The scene contains a microwave on a light brown desk.",
+      "visual_query": [
+        "An image of a microwave on a light brown desk"
+      ]
+    },
+    "parse_method": "api",
+    "confidence": 0.95
+  },
+  {
+    "query_idx": 169,
+    "scene_id": "scene0149_00",
+    "original_query": "The kitchen cabinet located above the oven",
+    "object_id": "8",
+    "Before_parsed_object_name": "kitchen cabinets",
+    "easy_or_hard": "hard",
+    "dep_or_indep": "indep",
+    "step1_parsing": {
+      "target_class": "kitchen cabinet",
+      "attributes": [],
+      "conditions": [
+        "it's located above the oven"
+      ],
+      "scene_feature": "The scene contains a kitchen cabinet positioned above an oven.",
+      "visual_query": [
+        "An image of a kitchen cabinet located above the oven"
+      ]
+    },
+    "parse_method": "api",
+    "confidence": 0.95
+  },
+  {
+    "query_idx": 170,
+    "scene_id": "scene0558_00",
+    "original_query": "the chair that does NOT have a blue bag on it.",
+    "object_id": "2",
+    "Before_parsed_object_name": "chair",
+    "easy_or_hard": "easy",
+    "dep_or_indep": "indep",
+    "step1_parsing": {
+      "target_class": "chair",
+      "attributes": [],
+      "conditions": [
+        "it does NOT have a blue bag on it"
+      ],
+      "scene_feature": "The scene contains a chair without a blue bag on it.",
+      "visual_query": [
+        "An image of a chair that does not have a blue bag on it"
+      ]
+    },
+    "parse_method": "api",
+    "confidence": 0.95
+  },
+  {
+    "query_idx": 171,
+    "scene_id": "scene0704_00",
+    "original_query": "the left most one among three artworks, directly above the blue shredder",
+    "object_id": "11",
+    "Before_parsed_object_name": "picture",
+    "easy_or_hard": "hard",
+    "dep_or_indep": "dep",
+    "step1_parsing": {
+      "target_class": "artworks",
+      "attributes": [],
+      "conditions": [
+        "it's the left most one among three artworks",
+        "it's directly above the blue shredder"
+      ],
+      "scene_feature": "The scene contains three artworks positioned above a blue shredder.",
+      "visual_query": [
+        "An image of the leftmost artwork among three artworks directly above a blue shredder"
+      ]
+    },
+    "parse_method": "api",
+    "confidence": 0.95
+  },
+  {
+    "query_idx": 172,
+    "scene_id": "scene0598_00",
+    "original_query": "when facing the table, chair on the back side on the left",
+    "object_id": "11",
+    "Before_parsed_object_name": "chair",
+    "easy_or_hard": "hard",
+    "dep_or_indep": "dep",
+    "step1_parsing": {
+      "target_class": "chair",
+      "attributes": [],
+      "conditions": [
+        "it's on the back side of the table when facing it",
+        "it's on the left side"
+      ],
+      "scene_feature": "The scene contains a table with a chair positioned on its back left side.",
+      "visual_query": [
+        "An image of a chair on the back left side of a table"
+      ]
+    },
+    "parse_method": "api",
+    "confidence": 0.95
+  },
+  {
+    "query_idx": 173,
+    "scene_id": "scene0598_00",
+    "original_query": "the monitor closest to the window",
+    "object_id": "3",
+    "Before_parsed_object_name": "monitor",
+    "easy_or_hard": "easy",
+    "dep_or_indep": "indep",
+    "step1_parsing": {
+      "target_class": "monitor",
+      "attributes": [],
+      "conditions": [
+        "it's closest to the window"
+      ],
+      "scene_feature": "The scene contains a monitor and a window.",
+      "visual_query": [
+        "An image of the monitor closest to the window"
+      ]
+    },
+    "parse_method": "api",
+    "confidence": 0.95
+  },
+  {
+    "query_idx": 174,
+    "scene_id": "scene0645_00",
+    "original_query": "The artwork directly above the bed with only pillows.",
+    "object_id": "58",
+    "Before_parsed_object_name": "picture",
+    "easy_or_hard": "easy",
+    "dep_or_indep": "indep",
+    "step1_parsing": {
+      "target_class": "artwork",
+      "attributes": [],
+      "conditions": [
+        "it's directly above the bed",
+        "the bed has only pillows"
+      ],
+      "scene_feature": "The scene contains a bed with pillows and an artwork positioned above it.",
+      "visual_query": [
+        "An image of an artwork directly above a bed with only pillows"
+      ]
+    },
+    "parse_method": "api",
+    "confidence": 0.95
+  },
+  {
+    "query_idx": 175,
+    "scene_id": "scene0221_00",
+    "original_query": "the pillow is directly to the right of the lamp",
+    "object_id": "45",
+    "Before_parsed_object_name": "pillow",
+    "easy_or_hard": "hard",
+    "dep_or_indep": "dep",
+    "step1_parsing": {
+      "target_class": "pillow",
+      "attributes": [],
+      "conditions": [
+        "it's directly to the right of the lamp"
+      ],
+      "scene_feature": "The scene contains a pillow positioned directly to the right of a lamp.",
+      "visual_query": [
+        "An image of a pillow directly to the right of the lamp"
+      ]
+    },
+    "parse_method": "api",
+    "confidence": 0.95
+  },
+  {
+    "query_idx": 176,
+    "scene_id": "scene0565_00",
+    "original_query": "Facing the boxes, the rightmost one that is in front of a green chair.",
+    "object_id": "7",
+    "Before_parsed_object_name": "box",
+    "easy_or_hard": "hard",
+    "dep_or_indep": "dep",
+    "step1_parsing": {
+      "target_class": "box",
+      "attributes": [],
+      "conditions": [
+        "it's facing the boxes",
+        "it's the rightmost one",
+        "it's in front of a green chair"
+      ],
+      "scene_feature": "The scene contains boxes and a green chair.",
+      "visual_query": [
+        "An image of the rightmost box facing the boxes in front of a green chair"
+      ]
+    },
+    "parse_method": "api",
+    "confidence": 0.95
+  },
+  {
+    "query_idx": 177,
+    "scene_id": "scene0256_00",
+    "original_query": "the curtains are grey",
+    "object_id": "9",
+    "Before_parsed_object_name": "curtain",
+    "easy_or_hard": "easy",
+    "dep_or_indep": "indep",
+    "step1_parsing": {
+      "target_class": "grey curtains",
+      "attributes": [
+        "they are grey"
+      ],
+      "conditions": [],
+      "scene_feature": "The scene contains grey curtains.",
+      "visual_query": [
+        "An image of grey curtains"
+      ]
+    },
+    "parse_method": "api",
+    "confidence": 0.95
+  },
+  {
+    "query_idx": 178,
+    "scene_id": "scene0461_00",
+    "original_query": "two armchairs, select the armchair on the right side, directly behind the table",
+    "object_id": "2",
+    "Before_parsed_object_name": "armchair",
+    "easy_or_hard": "easy",
+    "dep_or_indep": "dep",
+    "step1_parsing": {
+      "target_class": "armchair",
+      "attributes": [],
+      "conditions": [
+        "it's on the right side",
+        "it's directly behind the table"
+      ],
+      "scene_feature": "The scene contains two armchairs positioned behind a table.",
+      "visual_query": [
+        "An image of the right armchair directly behind the table"
+      ]
+    },
+    "parse_method": "api",
+    "confidence": 0.95
+  },
+  {
+    "query_idx": 179,
+    "scene_id": "scene0609_00",
+    "original_query": "The square table in the middle of the room.",
+    "object_id": "4",
+    "Before_parsed_object_name": "table",
+    "easy_or_hard": "hard",
+    "dep_or_indep": "indep",
+    "step1_parsing": {
+      "target_class": "square table",
+      "attributes": [
+        "it's square"
+      ],
+      "conditions": [
+        "it's in the middle of the room"
+      ],
+      "scene_feature": "The scene contains a square table positioned in the middle of the room.",
+      "visual_query": [
+        "An image of a square table in the middle of the room"
+      ]
+    },
+    "parse_method": "api",
+    "confidence": 0.95
+  },
+  {
+    "query_idx": 180,
+    "scene_id": "scene0435_00",
+    "original_query": "The shoes furthest from the front door.",
+    "object_id": "16",
+    "Before_parsed_object_name": "shoes",
+    "easy_or_hard": "easy",
+    "dep_or_indep": "dep",
+    "step1_parsing": {
+      "target_class": "shoes",
+      "attributes": [],
+      "conditions": [
+        "they are furthest from the front door"
+      ],
+      "scene_feature": "The scene contains shoes and a front door.",
+      "visual_query": [
+        "An image of the shoes furthest from the front door"
+      ]
+    },
+    "parse_method": "api",
+    "confidence": 0.95
+  },
+  {
+    "query_idx": 181,
+    "scene_id": "scene0343_00",
+    "original_query": "When pushing in this chair, it is the chair on the right.",
+    "object_id": "18",
+    "Before_parsed_object_name": "chair",
+    "easy_or_hard": "easy",
+    "dep_or_indep": "dep",
+    "step1_parsing": {
+      "target_class": "chair",
+      "attributes": [],
+      "conditions": [
+        "it's on the right when pushing it in"
+      ],
+      "scene_feature": "The scene contains a chair that is on the right when being pushed in.",
+      "visual_query": [
+        "An image of the chair on the right when pushing it in"
+      ]
+    },
+    "parse_method": "api",
+    "confidence": 0.95
+  },
+  {
+    "query_idx": 182,
+    "scene_id": "scene0653_00",
+    "original_query": "The desk close to the window, with only a power strip, a monitor, a keyboard and a mouse. on the left of another desk with a white file box",
+    "object_id": "14",
+    "Before_parsed_object_name": "desk",
+    "easy_or_hard": "hard",
+    "dep_or_indep": "indep",
+    "step1_parsing": {
+      "target_class": "desk",
+      "attributes": [
+        "it has only a power strip, a monitor, a keyboard and a mouse"
+      ],
+      "conditions": [
+        "it's close to the window",
+        "it's on the left of another desk with a white file box"
+      ],
+      "scene_feature": "The scene contains a desk close to a window and another desk with a white file box.",
+      "visual_query": [
+        "An image of a desk close to the window with a power strip, monitor, keyboard and mouse on the left of another desk with a white file box"
+      ]
+    },
+    "parse_method": "api",
+    "confidence": 0.95
+  },
+  {
+    "query_idx": 183,
+    "scene_id": "scene0100_00",
+    "original_query": "The cup in the middle",
+    "object_id": "18",
+    "Before_parsed_object_name": "cup",
+    "easy_or_hard": "hard",
+    "dep_or_indep": "indep",
+    "step1_parsing": {
+      "target_class": "cup",
+      "attributes": [],
+      "conditions": [
+        "it's in the middle"
+      ],
+      "scene_feature": "The scene contains a cup positioned in the middle.",
+      "visual_query": [
+        "An image of a cup in the middle"
+      ]
+    },
+    "parse_method": "api",
+    "confidence": 0.95
+  },
+  {
+    "query_idx": 184,
+    "scene_id": "scene0488_00",
+    "original_query": "the cabinets above the sink",
+    "object_id": "18",
+    "Before_parsed_object_name": "kitchen cabinets",
+    "easy_or_hard": "hard",
+    "dep_or_indep": "indep",
+    "step1_parsing": {
+      "target_class": "cabinets",
+      "attributes": [],
+      "conditions": [
+        "they are above the sink"
+      ],
+      "scene_feature": "The scene contains cabinets positioned above a sink.",
+      "visual_query": [
+        "An image of cabinets above the sink"
+      ]
+    },
+    "parse_method": "api",
+    "confidence": 0.95
+  },
+  {
+    "query_idx": 185,
+    "scene_id": "scene0328_00",
+    "original_query": "This sign is next to the sink and on the counter.",
+    "object_id": "28",
+    "Before_parsed_object_name": "sign",
+    "easy_or_hard": "hard",
+    "dep_or_indep": "indep",
+    "step1_parsing": {
+      "target_class": "sign",
+      "attributes": [],
+      "conditions": [
+        "it's next to the sink",
+        "it's on the counter"
+      ],
+      "scene_feature": "The scene contains a sign positioned next to a sink on a counter.",
+      "visual_query": [
+        "An image of a sign next to the sink on the counter"
+      ]
+    },
+    "parse_method": "api",
+    "confidence": 0.95
+  },
+  {
+    "query_idx": 186,
+    "scene_id": "scene0565_00",
+    "original_query": "You want the window that is dark greyish green to the right of the window with pictures on it",
+    "object_id": "34",
+    "Before_parsed_object_name": "window",
+    "easy_or_hard": "hard",
+    "dep_or_indep": "dep",
+    "step1_parsing": {
+      "target_class": "dark greyish green window",
+      "attributes": [
+        "it's dark greyish green"
+      ],
+      "conditions": [
+        "it's to the right of the window with pictures on it"
+      ],
+      "scene_feature": "The scene contains a dark greyish green window positioned to the right of another window with pictures on it.",
+      "visual_query": [
+        "An image of a dark greyish green window to the right of the window with pictures on it"
+      ]
+    },
+    "parse_method": "api",
+    "confidence": 0.95
+  },
+  {
+    "query_idx": 187,
+    "scene_id": "scene0549_00",
+    "original_query": "The window near the table, not the one near the shelves.",
+    "object_id": "30",
+    "Before_parsed_object_name": "window",
+    "easy_or_hard": "easy",
+    "dep_or_indep": "indep",
+    "step1_parsing": {
+      "target_class": "window",
+      "attributes": [],
+      "conditions": [
+        "it's near the table",
+        "it's not the one near the shelves"
+      ],
+      "scene_feature": "The scene contains a window near a table and another window near shelves.",
+      "visual_query": [
+        "An image of the window near the table, not the one near the shelves"
+      ]
+    },
+    "parse_method": "api",
+    "confidence": 0.95
+  },
+  {
+    "query_idx": 188,
+    "scene_id": "scene0648_00",
+    "original_query": "the chair in front of the window and between the beds",
+    "object_id": "26",
+    "Before_parsed_object_name": "chair",
+    "easy_or_hard": "easy",
+    "dep_or_indep": "dep",
+    "step1_parsing": {
+      "target_class": "chair",
+      "attributes": [],
+      "conditions": [
+        "it's in front of the window",
+        "it's between the beds"
+      ],
+      "scene_feature": "The scene contains a chair positioned in front of a window and between beds.",
+      "visual_query": [
+        "An image of a chair in front of the window and between the beds"
+      ]
+    },
+    "parse_method": "api",
+    "confidence": 0.95
+  },
+  {
+    "query_idx": 189,
+    "scene_id": "scene0648_00",
+    "original_query": "choose the plant closest to the bed.",
+    "object_id": "9",
+    "Before_parsed_object_name": "plant",
+    "easy_or_hard": "easy",
+    "dep_or_indep": "indep",
+    "step1_parsing": {
+      "target_class": "plant",
+      "attributes": [],
+      "conditions": [
+        "it's closest to the bed"
+      ],
+      "scene_feature": "The scene contains a plant and a bed.",
+      "visual_query": [
+        "An image of the plant closest to the bed"
+      ]
+    },
+    "parse_method": "api",
+    "confidence": 0.95
+  },
+  {
+    "query_idx": 190,
+    "scene_id": "scene0412_00",
+    "original_query": "the trash can is black, it's the tallest one among four trash cans",
+    "object_id": "14",
+    "Before_parsed_object_name": "trash can",
+    "easy_or_hard": "hard",
+    "dep_or_indep": "dep",
+    "step1_parsing": {
+      "target_class": "black trash can",
+      "attributes": [
+        "it's black"
+      ],
+      "conditions": [
+        "it's the tallest one among four trash cans"
+      ],
+      "scene_feature": "The scene contains four trash cans, with the target being the tallest black one.",
+      "visual_query": [
+        "An image of the tallest black trash can among four trash cans"
+      ]
+    },
+    "parse_method": "api",
+    "confidence": 0.95
+  },
+  {
+    "query_idx": 191,
+    "scene_id": "scene0050_00",
+    "original_query": "Choose the glass doors.",
+    "object_id": "8",
+    "Before_parsed_object_name": "doors",
+    "easy_or_hard": "easy",
+    "dep_or_indep": "indep",
+    "step1_parsing": {
+      "target_class": "glass doors",
+      "attributes": [
+        "they are glass"
+      ],
+      "conditions": [],
+      "scene_feature": "The scene contains glass doors.",
+      "visual_query": [
+        "An image of glass doors"
+      ]
+    },
+    "parse_method": "api",
+    "confidence": 0.95
+  },
+  {
+    "query_idx": 192,
+    "scene_id": "scene0616_00",
+    "original_query": "Choose the round table that is NOT in the corner.",
+    "object_id": "4",
+    "Before_parsed_object_name": "table",
+    "easy_or_hard": "easy",
+    "dep_or_indep": "indep",
+    "step1_parsing": {
+      "target_class": "round table",
+      "attributes": [
+        "it's round"
+      ],
+      "conditions": [
+        "it's NOT in the corner"
+      ],
+      "scene_feature": "The scene contains round tables.",
+      "visual_query": [
+        "An image of a round table that is not in the corner"
+      ]
+    },
+    "parse_method": "api",
+    "confidence": 0.95
+  },
+  {
+    "query_idx": 193,
+    "scene_id": "scene0011_00",
+    "original_query": "This trashcan is by a double door.",
+    "object_id": "32",
+    "Before_parsed_object_name": "trash can",
+    "easy_or_hard": "easy",
+    "dep_or_indep": "indep",
+    "step1_parsing": {
+      "target_class": "trashcan",
+      "attributes": [],
+      "conditions": [
+        "it's by a double door"
+      ],
+      "scene_feature": "The scene contains a trashcan positioned by a double door.",
+      "visual_query": [
+        "An image of a trashcan by a double door"
+      ]
+    },
+    "parse_method": "api",
+    "confidence": 0.95
+  },
+  {
+    "query_idx": 194,
+    "scene_id": "scene0353_00",
+    "original_query": "if looking at the window from the door, the desk on the right.",
+    "object_id": "17",
+    "Before_parsed_object_name": "desk",
+    "easy_or_hard": "easy",
+    "dep_or_indep": "dep",
+    "step1_parsing": {
+      "target_class": "desk",
+      "attributes": [],
+      "conditions": [
+        "it's on the right when looking at the window from the door"
+      ],
+      "scene_feature": "The scene contains a window and a door.",
+      "visual_query": [
+        "An image of a desk on the right when looking at the window from the door"
+      ]
+    },
+    "parse_method": "api",
+    "confidence": 0.95
+  },
+  {
+    "query_idx": 195,
+    "scene_id": "scene0699_00",
+    "original_query": "Standing at the foot of the bed, looking at the head of the bed, it's the pillow on the left",
+    "object_id": "26",
+    "Before_parsed_object_name": "pillow",
+    "easy_or_hard": "easy",
+    "dep_or_indep": "dep",
+    "step1_parsing": {
+      "target_class": "pillow",
+      "attributes": [],
+      "conditions": [
+        "it's at the head of the bed",
+        "it's on the left when standing at the foot of the bed and looking at the head"
+      ],
+      "scene_feature": "The scene contains a bed with pillows at its head.",
+      "visual_query": [
+        "An image of the left pillow at the head of the bed when viewed from the foot"
+      ]
+    },
+    "parse_method": "api",
+    "confidence": 0.95
+  },
+  {
+    "query_idx": 196,
+    "scene_id": "scene0353_00",
+    "original_query": "This black backpack on the ground, with blue shoes nearby.",
+    "object_id": "32",
+    "Before_parsed_object_name": "backpack",
+    "easy_or_hard": "easy",
+    "dep_or_indep": "indep",
+    "step1_parsing": {
+      "target_class": "black backpack",
+      "attributes": [
+        "it's black"
+      ],
+      "conditions": [
+        "it's on the ground",
+        "it has blue shoes nearby"
+      ],
+      "scene_feature": "The scene contains a black backpack on the ground with blue shoes nearby.",
+      "visual_query": [
+        "An image of a black backpack on the ground with blue shoes nearby"
+      ]
+    },
+    "parse_method": "api",
+    "confidence": 0.95
+  },
+  {
+    "query_idx": 197,
+    "scene_id": "scene0025_00",
+    "original_query": "It is a bottle of water betweem a white keyboard and a black keyboard. It is near a bottle of cola",
+    "object_id": "31",
+    "Before_parsed_object_name": "cup",
+    "easy_or_hard": "easy",
+    "dep_or_indep": "indep",
+    "step1_parsing": {
+      "target_class": "bottle",
+      "attributes": [
+        "it's a bottle of water"
+      ],
+      "conditions": [
+        "it's between a white keyboard and a black keyboard",
+        "it's near a bottle of cola"
+      ],
+      "scene_feature": "The scene contains a bottle of water between a white keyboard and a black keyboard, near a bottle of cola.",
+      "visual_query": [
+        "An image of a bottle of water between a white keyboard and a black keyboard near a bottle of cola"
+      ]
+    },
+    "parse_method": "api",
+    "confidence": 0.95
+  },
+  {
+    "query_idx": 198,
+    "scene_id": "scene0678_00",
+    "original_query": "When facing the long gray counter it is the window in the middle.",
+    "object_id": "25",
+    "Before_parsed_object_name": "window",
+    "easy_or_hard": "hard",
+    "dep_or_indep": "dep",
+    "step1_parsing": {
+      "target_class": "window",
+      "attributes": [],
+      "conditions": [
+        "it's in the middle",
+        "it's facing the long gray counter"
+      ],
+      "scene_feature": "The scene contains a long gray counter and a window.",
+      "visual_query": [
+        "An image of the middle window facing the long gray counter"
+      ]
+    },
+    "parse_method": "api",
+    "confidence": 0.95
+  },
+  {
+    "query_idx": 199,
+    "scene_id": "scene0251_00",
+    "original_query": "The trash can in the corner with the blue bag. It's the rightmost one among a row of three trash cans. The word 'cans' appear in the trash can",
+    "object_id": "11",
+    "Before_parsed_object_name": "trash can",
+    "easy_or_hard": "hard",
+    "dep_or_indep": "indep",
+    "step1_parsing": {
+      "target_class": "trash can",
+      "attributes": [
+        "it has a blue bag",
+        "the word 'cans' appears on it"
+      ],
+      "conditions": [
+        "it's in the corner",
+        "it's the rightmost one among a row of three trash cans"
+      ],
+      "scene_feature": "The scene contains three trash cans arranged in a row in a corner.",
+      "visual_query": [
+        "An image of the rightmost trash can with a blue bag and the word 'cans' among three trash cans in the corner"
+      ]
+    },
+    "parse_method": "api",
+    "confidence": 0.95
+  },
+  {
+    "query_idx": 200,
+    "scene_id": "scene0664_00",
+    "original_query": "The white towel hanging behind the shower curtain.",
+    "object_id": "14",
+    "Before_parsed_object_name": "towel",
+    "easy_or_hard": "hard",
+    "dep_or_indep": "indep",
+    "step1_parsing": {
+      "target_class": "white towel",
+      "attributes": [
+        "it's white",
+        "it's hanging"
+      ],
+      "conditions": [
+        "it's behind the shower curtain"
+      ],
+      "scene_feature": "The scene contains a white towel hanging behind a shower curtain.",
+      "visual_query": [
+        "An image of a white towel hanging behind the shower curtain"
+      ]
+    },
+    "parse_method": "api",
+    "confidence": 0.95
+  },
+  {
+    "query_idx": 201,
+    "scene_id": "scene0651_00",
+    "original_query": "Choose the chair that is closest to the kitchen.",
+    "object_id": "8",
+    "Before_parsed_object_name": "chair",
+    "easy_or_hard": "hard",
+    "dep_or_indep": "indep",
+    "step1_parsing": {
+      "target_class": "chair",
+      "attributes": [],
+      "conditions": [
+        "it's closest to the kitchen"
+      ],
+      "scene_feature": "The scene contains a chair and a kitchen.",
+      "visual_query": [
+        "An image of the chair closest to the kitchen"
+      ]
+    },
+    "parse_method": "api",
+    "confidence": 0.95
+  },
+  {
+    "query_idx": 202,
+    "scene_id": "scene0461_00",
+    "original_query": "two armchairs, select the armchair on the right side, directly behind the table",
+    "object_id": "2",
+    "Before_parsed_object_name": "armchair",
+    "easy_or_hard": "easy",
+    "dep_or_indep": "dep",
+    "step1_parsing": {
+      "target_class": "armchair",
+      "attributes": [],
+      "conditions": [
+        "it's on the right side",
+        "it's directly behind the table"
+      ],
+      "scene_feature": "The scene contains two armchairs positioned behind a table.",
+      "visual_query": [
+        "An image of the armchair on the right side directly behind the table"
+      ]
+    },
+    "parse_method": "api",
+    "confidence": 0.95
+  },
+  {
+    "query_idx": 203,
+    "scene_id": "scene0607_00",
+    "original_query": "the sink is to the right of the metal thing on the wall and on the right of the sink on the wall is so meting white and elongated. also to the right of the sink are plastic containers.",
+    "object_id": "16",
+    "Before_parsed_object_name": "sink",
+    "easy_or_hard": "easy",
+    "dep_or_indep": "dep",
+    "step1_parsing": {
+      "target_class": "sink",
+      "attributes": [],
+      "conditions": [
+        "it's to the right of the metal thing on the wall",
+        "on the right of the sink on the wall is something white and elongated",
+        "to the right of the sink are plastic containers"
+      ],
+      "scene_feature": "The scene contains a sink, a metal thing on the wall, something white and elongated on the wall, and plastic containers.",
+      "visual_query": [
+        "An image of a sink to the right of a metal wall object, with a white elongated item and plastic containers to its right"
+      ]
+    },
+    "parse_method": "api",
+    "confidence": 0.95
+  },
+  {
+    "query_idx": 204,
+    "scene_id": "scene0222_00",
+    "original_query": "this desk with an electric fan.",
+    "object_id": "13",
+    "Before_parsed_object_name": "desk",
+    "easy_or_hard": "easy",
+    "dep_or_indep": "indep",
+    "step1_parsing": {
+      "target_class": "desk",
+      "attributes": [
+        "it has an electric fan"
+      ],
+      "conditions": [],
+      "scene_feature": "The scene contains a desk with an electric fan.",
+      "visual_query": [
+        "An image of a desk with an electric fan"
+      ]
+    },
+    "parse_method": "api",
+    "confidence": 0.95
+  },
+  {
+    "query_idx": 205,
+    "scene_id": "scene0353_00",
+    "original_query": "The desk with a green dish, there is a red backpack under it",
+    "object_id": "50",
+    "Before_parsed_object_name": "desk",
+    "easy_or_hard": "easy",
+    "dep_or_indep": "dep",
+    "step1_parsing": {
+      "target_class": "desk",
+      "attributes": [
+        "it has a green dish on it"
+      ],
+      "conditions": [
+        "there is a red backpack under it"
+      ],
+      "scene_feature": "The scene contains a desk with a green dish on it and a red backpack under it.",
+      "visual_query": [
+        "An image of a desk with a green dish on it and a red backpack under it"
+      ]
+    },
+    "parse_method": "api",
+    "confidence": 0.95
+  },
+  {
+    "query_idx": 206,
+    "scene_id": "scene0697_00",
+    "original_query": "From the foot of the bed choose the dresser that is to your right. it is the shorter dresser with 8 drawers.",
+    "object_id": "11",
+    "Before_parsed_object_name": "dresser",
+    "easy_or_hard": "easy",
+    "dep_or_indep": "dep",
+    "step1_parsing": {
+      "target_class": "dresser",
+      "attributes": [
+        "it's shorter",
+        "it has 8 drawers"
+      ],
+      "conditions": [
+        "it's to the right from the foot of the bed"
+      ],
+      "scene_feature": "The scene contains a bed and a dresser to the right from the foot of the bed.",
+      "visual_query": [
+        "An image of the shorter dresser with 8 drawers to the right from the foot of the bed"
+      ]
+    },
+    "parse_method": "api",
+    "confidence": 0.95
+  },
+  {
+    "query_idx": 207,
+    "scene_id": "scene0686_00",
+    "original_query": "This toilet is the one with the seat up, and is in the stall closest to the sink.",
+    "object_id": "23",
+    "Before_parsed_object_name": "toilet",
+    "easy_or_hard": "easy",
+    "dep_or_indep": "indep",
+    "step1_parsing": {
+      "target_class": "toilet",
+      "attributes": [
+        "the seat is up"
+      ],
+      "conditions": [
+        "it's in the stall closest to the sink"
+      ],
+      "scene_feature": "The scene contains a toilet in a stall near a sink.",
+      "visual_query": [
+        "An image of a toilet with seat up in the stall closest to the sink"
+      ]
+    },
+    "parse_method": "api",
+    "confidence": 0.95
+  },
+  {
+    "query_idx": 208,
+    "scene_id": "scene0046_00",
+    "original_query": "Find the backpack on the ground, next to the shoes",
+    "object_id": "50",
+    "Before_parsed_object_name": "backpack",
+    "easy_or_hard": "hard",
+    "dep_or_indep": "indep",
+    "step1_parsing": {
+      "target_class": "backpack",
+      "attributes": [],
+      "conditions": [
+        "it's on the ground",
+        "it's next to the shoes"
+      ],
+      "scene_feature": "The scene contains a backpack on the ground next to shoes.",
+      "visual_query": [
+        "An image of a backpack on the ground next to shoes"
+      ]
+    },
+    "parse_method": "api",
+    "confidence": 0.95
+  },
+  {
+    "query_idx": 209,
+    "scene_id": "scene0697_00",
+    "original_query": "The darker brown nightstand on the right side of the bed, with two remote controls and a lamp sitting on top",
+    "object_id": "6",
+    "Before_parsed_object_name": "nightstand",
+    "easy_or_hard": "easy",
+    "dep_or_indep": "indep",
+    "step1_parsing": {
+      "target_class": "darker brown nightstand",
+      "attributes": [
+        "it's darker brown"
+      ],
+      "conditions": [
+        "it's on the right side of the bed",
+        "it has two remote controls and a lamp sitting on top"
+      ],
+      "scene_feature": "The scene contains a bed with a nightstand on its right side.",
+      "visual_query": [
+        "An image of a darker brown nightstand on the right side of the bed with two remote controls and a lamp on top"
+      ]
+    },
+    "parse_method": "api",
+    "confidence": 0.95
+  },
+  {
+    "query_idx": 210,
+    "scene_id": "scene0653_00",
+    "original_query": "The window that does not have a computer facing directly away from it",
+    "object_id": "25",
+    "Before_parsed_object_name": "window",
+    "easy_or_hard": "easy",
+    "dep_or_indep": "dep",
+    "step1_parsing": {
+      "target_class": "window",
+      "attributes": [],
+      "conditions": [
+        "it does not have a computer facing directly away from it"
+      ],
+      "scene_feature": "The scene contains a window and a computer.",
+      "visual_query": [
+        "An image of the window that does not have a computer facing directly away from it"
+      ]
+    },
+    "parse_method": "api",
+    "confidence": 0.95
+  },
+  {
+    "query_idx": 211,
+    "scene_id": "scene0494_00",
+    "original_query": "Choose the chair that is closest to the trash can.",
+    "object_id": "2",
+    "Before_parsed_object_name": "chair",
+    "easy_or_hard": "hard",
+    "dep_or_indep": "indep",
+    "step1_parsing": {
+      "target_class": "chair",
+      "attributes": [],
+      "conditions": [
+        "it's closest to the trash can"
+      ],
+      "scene_feature": "The scene contains a chair and a trash can.",
+      "visual_query": [
+        "An image of the chair closest to the trash can"
+      ]
+    },
+    "parse_method": "api",
+    "confidence": 0.95
+  },
+  {
+    "query_idx": 212,
+    "scene_id": "scene0095_00",
+    "original_query": "Of the 5 monitors facing you, the keyboard that is directly in front of the center monitor",
+    "object_id": "28",
+    "Before_parsed_object_name": "keyboard",
+    "easy_or_hard": "hard",
+    "dep_or_indep": "dep",
+    "step1_parsing": {
+      "target_class": "keyboard",
+      "attributes": [],
+      "conditions": [
+        "it's directly in front of the center monitor",
+        "it's among 5 monitors facing you"
+      ],
+      "scene_feature": "The scene contains five monitors facing the viewer.",
+      "visual_query": [
+        "An image of a keyboard directly in front of the center monitor among five monitors facing you"
+      ]
+    },
+    "parse_method": "api",
+    "confidence": 0.95
+  },
+  {
+    "query_idx": 213,
+    "scene_id": "scene0251_00",
+    "original_query": "The trashcan next to the open doorway.",
+    "object_id": "12",
+    "Before_parsed_object_name": "trash can",
+    "easy_or_hard": "hard",
+    "dep_or_indep": "indep",
+    "step1_parsing": {
+      "target_class": "trashcan",
+      "attributes": [],
+      "conditions": [
+        "it's next to the open doorway"
+      ],
+      "scene_feature": "The scene contains a trashcan positioned next to an open doorway.",
+      "visual_query": [
+        "An image of a trashcan next to the open doorway"
+      ]
+    },
+    "parse_method": "api",
+    "confidence": 0.95
+  },
+  {
+    "query_idx": 214,
+    "scene_id": "scene0328_00",
+    "original_query": "Find the sign that is under the cabinet, on the right of the sink. The sign is the rightmost one.",
+    "object_id": "30",
+    "Before_parsed_object_name": "sign",
+    "easy_or_hard": "hard",
+    "dep_or_indep": "indep",
+    "step1_parsing": {
+      "target_class": "sign",
+      "attributes": [],
+      "conditions": [
+        "it's under the cabinet",
+        "it's on the right of the sink",
+        "it's the rightmost one"
+      ],
+      "scene_feature": "The scene contains a cabinet, a sink, and signs.",
+      "visual_query": [
+        "An image of the rightmost sign under the cabinet on the right of the sink"
+      ]
+    },
+    "parse_method": "api",
+    "confidence": 0.95
+  },
+  {
+    "query_idx": 215,
+    "scene_id": "scene0389_00",
+    "original_query": "The door that has a painting to the left of it.",
+    "object_id": "12",
+    "Before_parsed_object_name": "door",
+    "easy_or_hard": "easy",
+    "dep_or_indep": "dep",
+    "step1_parsing": {
+      "target_class": "door",
+      "attributes": [],
+      "conditions": [
+        "it has a painting to the left of it"
+      ],
+      "scene_feature": "The scene contains a door with a painting positioned to its left.",
+      "visual_query": [
+        "An image of a door with a painting to the left of it"
+      ]
+    },
+    "parse_method": "api",
+    "confidence": 0.95
+  },
+  {
+    "query_idx": 216,
+    "scene_id": "scene0629_00",
+    "original_query": "The picture that is slightly behind the air matress propped on the wall",
+    "object_id": "32",
+    "Before_parsed_object_name": "picture",
+    "easy_or_hard": "hard",
+    "dep_or_indep": "dep",
+    "step1_parsing": {
+      "target_class": "picture",
+      "attributes": [],
+      "conditions": [
+        "it's slightly behind the air mattress",
+        "it's propped on the wall"
+      ],
+      "scene_feature": "The scene contains a picture positioned slightly behind an air mattress and propped on the wall.",
+      "visual_query": [
+        "An image of a picture slightly behind the air mattress propped on the wall"
+      ]
+    },
+    "parse_method": "api",
+    "confidence": 0.95
+  },
+  {
+    "query_idx": 217,
+    "scene_id": "scene0535_00",
+    "original_query": "the chair between the desks in the middle of the room",
+    "object_id": "26",
+    "Before_parsed_object_name": "chair",
+    "easy_or_hard": "hard",
+    "dep_or_indep": "indep",
+    "step1_parsing": {
+      "target_class": "chair",
+      "attributes": [],
+      "conditions": [
+        "it's between the desks",
+        "it's in the middle of the room"
+      ],
+      "scene_feature": "The scene contains a chair positioned between desks in the middle of the room.",
+      "visual_query": [
+        "An image of a chair between the desks in the middle of the room"
+      ]
+    },
+    "parse_method": "api",
+    "confidence": 0.95
+  },
+  {
+    "query_idx": 218,
+    "scene_id": "scene0549_00",
+    "original_query": "round table in corner with something black on it",
+    "object_id": "7",
+    "Before_parsed_object_name": "end table",
+    "easy_or_hard": "hard",
+    "dep_or_indep": "indep",
+    "step1_parsing": {
+      "target_class": "round table",
+      "attributes": [
+        "it's round"
+      ],
+      "conditions": [
+        "it's in the corner",
+        "it has something black on it"
+      ],
+      "scene_feature": "The scene contains a round table in a corner with something black on it.",
+      "visual_query": [
+        "An image of a round table in the corner with something black on it"
+      ]
+    },
+    "parse_method": "api",
+    "confidence": 0.95
+  },
+  {
+    "query_idx": 219,
+    "scene_id": "scene0644_00",
+    "original_query": "the cabinet closest to the right side of the door",
+    "object_id": "8",
+    "Before_parsed_object_name": "cabinet",
+    "easy_or_hard": "easy",
+    "dep_or_indep": "indep",
+    "step1_parsing": {
+      "target_class": "cabinet",
+      "attributes": [],
+      "conditions": [
+        "it's closest to the right side of the door"
+      ],
+      "scene_feature": "The scene contains a cabinet and a door.",
+      "visual_query": [
+        "An image of the cabinet closest to the right side of the door"
+      ]
+    },
+    "parse_method": "api",
+    "confidence": 0.95
+  },
+  {
+    "query_idx": 220,
+    "scene_id": "scene0064_00",
+    "original_query": "the armchair facing the door",
+    "object_id": "7",
+    "Before_parsed_object_name": "armchair",
+    "easy_or_hard": "easy",
+    "dep_or_indep": "dep",
+    "step1_parsing": {
+      "target_class": "armchair",
+      "attributes": [],
+      "conditions": [
+        "it's facing the door"
+      ],
+      "scene_feature": "The scene contains an armchair and a door.",
+      "visual_query": [
+        "An image of an armchair facing the door"
+      ]
+    },
+    "parse_method": "api",
+    "confidence": 0.95
+  },
+  {
+    "query_idx": 221,
+    "scene_id": "scene0652_00",
+    "original_query": "The only pillow that isn't on the bed",
+    "object_id": "17",
+    "Before_parsed_object_name": "pillow",
+    "easy_or_hard": "hard",
+    "dep_or_indep": "indep",
+    "step1_parsing": {
+      "target_class": "pillow",
+      "attributes": [],
+      "conditions": [
+        "it's not on the bed"
+      ],
+      "scene_feature": "The scene contains a bed and a pillow.",
+      "visual_query": [
+        "An image of the only pillow that isn't on the bed"
+      ]
+    },
+    "parse_method": "api",
+    "confidence": 0.95
+  },
+  {
+    "query_idx": 222,
+    "scene_id": "scene0300_00",
+    "original_query": "It is the brown table with a bag on it.",
+    "object_id": "6",
+    "Before_parsed_object_name": "table",
+    "easy_or_hard": "easy",
+    "dep_or_indep": "indep",
+    "step1_parsing": {
+      "target_class": "brown table",
+      "attributes": [
+        "it's brown"
+      ],
+      "conditions": [
+        "it has a bag on it"
+      ],
+      "scene_feature": "The scene contains a brown table with a bag on it.",
+      "visual_query": [
+        "An image of a brown table with a bag on it"
+      ]
+    },
+    "parse_method": "api",
+    "confidence": 0.95
+  },
+  {
+    "query_idx": 223,
+    "scene_id": "scene0700_00",
+    "original_query": "The schoolbag is standing upright on the ground",
+    "object_id": "6",
+    "Before_parsed_object_name": "backpack",
+    "easy_or_hard": "easy",
+    "dep_or_indep": "indep",
+    "step1_parsing": {
+      "target_class": "schoolbag",
+      "attributes": [
+        "it's standing upright"
+      ],
+      "conditions": [
+        "it's on the ground"
+      ],
+      "scene_feature": "The scene contains a schoolbag standing upright on the ground.",
+      "visual_query": [
+        "An image of a schoolbag standing upright on the ground"
+      ]
+    },
+    "parse_method": "api",
+    "confidence": 0.95
+  },
+  {
+    "query_idx": 224,
+    "scene_id": "scene0207_00",
+    "original_query": "Bathroom sink next to the toilet.",
+    "object_id": "57",
+    "Before_parsed_object_name": "sink",
+    "easy_or_hard": "easy",
+    "dep_or_indep": "indep",
+    "step1_parsing": {
+      "target_class": "bathroom sink",
+      "attributes": [],
+      "conditions": [
+        "it's next to the toilet"
+      ],
+      "scene_feature": "The scene contains a bathroom sink positioned next to a toilet.",
+      "visual_query": [
+        "An image of a bathroom sink next to the toilet"
+      ]
+    },
+    "parse_method": "api",
+    "confidence": 0.95
+  },
+  {
+    "query_idx": 225,
+    "scene_id": "scene0643_00",
+    "original_query": "Turn and face the small white fridge between the desks and it's the desk on the left beside the fridge.",
+    "object_id": "40",
+    "Before_parsed_object_name": "desk",
+    "easy_or_hard": "hard",
+    "dep_or_indep": "dep",
+    "step1_parsing": {
+      "target_class": "desk",
+      "attributes": [],
+      "conditions": [
+        "it's on the left beside the small white fridge",
+        "the small white fridge is between the desks"
+      ],
+      "scene_feature": "The scene contains a small white fridge between desks, with the target desk on the left beside the fridge.",
+      "visual_query": [
+        "An image of the desk on the left beside a small white fridge between desks"
+      ]
+    },
+    "parse_method": "api",
+    "confidence": 0.95
+  },
+  {
+    "query_idx": 226,
+    "scene_id": "scene0645_00",
+    "original_query": "lamp in between the beds",
+    "object_id": "33",
+    "Before_parsed_object_name": "lamp",
+    "easy_or_hard": "hard",
+    "dep_or_indep": "indep",
+    "step1_parsing": {
+      "target_class": "lamp",
+      "attributes": [],
+      "conditions": [
+        "it's in between the beds"
+      ],
+      "scene_feature": "The scene contains a lamp positioned between beds.",
+      "visual_query": [
+        "An image of a lamp in between the beds"
+      ]
+    },
+    "parse_method": "api",
+    "confidence": 0.95
+  },
+  {
+    "query_idx": 227,
+    "scene_id": "scene0426_00",
+    "original_query": "Find the monitor that sits on the table near the window blinds.",
+    "object_id": "16",
+    "Before_parsed_object_name": "monitor",
+    "easy_or_hard": "hard",
+    "dep_or_indep": "indep",
+    "step1_parsing": {
+      "target_class": "monitor",
+      "attributes": [],
+      "conditions": [
+        "it sits on the table",
+        "it is near the window blinds"
+      ],
+      "scene_feature": "The scene contains a monitor on a table near window blinds.",
+      "visual_query": [
+        "An image of a monitor on a table near window blinds"
+      ]
+    },
+    "parse_method": "api",
+    "confidence": 0.95
+  },
+  {
+    "query_idx": 228,
+    "scene_id": "scene0196_00",
+    "original_query": "It's a table. On the side near the window, the one in the middle of the row of three tables",
+    "object_id": "2",
+    "Before_parsed_object_name": "table",
+    "easy_or_hard": "hard",
+    "dep_or_indep": "dep",
+    "step1_parsing": {
+      "target_class": "table",
+      "attributes": [],
+      "conditions": [
+        "it's on the side near the window",
+        "it's the one in the middle of the row of three tables"
+      ],
+      "scene_feature": "The scene contains a row of three tables, with one positioned near a window.",
+      "visual_query": [
+        "An image of the middle table in a row of three tables on the side near the window"
+      ]
+    },
+    "parse_method": "api",
+    "confidence": 0.95
+  },
+  {
+    "query_idx": 229,
+    "scene_id": "scene0458_00",
+    "original_query": "The bottle is the only one sitting on the bathroom counter next to the sink",
+    "object_id": "18",
+    "Before_parsed_object_name": "bottle",
+    "easy_or_hard": "hard",
+    "dep_or_indep": "indep",
+    "step1_parsing": {
+      "target_class": "bottle",
+      "attributes": [],
+      "conditions": [
+        "it's the only one",
+        "it's sitting on the bathroom counter",
+        "it's next to the sink"
+      ],
+      "scene_feature": "The scene contains a bathroom counter with a sink.",
+      "visual_query": [
+        "An image of the only bottle sitting on the bathroom counter next to the sink"
+      ]
+    },
+    "parse_method": "api",
+    "confidence": 0.95
+  },
+  {
+    "query_idx": 230,
+    "scene_id": "scene0025_00",
+    "original_query": "Much taller shelf of the two",
+    "object_id": "11",
+    "Before_parsed_object_name": "shelf",
+    "easy_or_hard": "easy",
+    "dep_or_indep": "indep",
+    "step1_parsing": {
+      "target_class": "taller shelf",
+      "attributes": [
+        "it's much taller"
+      ],
+      "conditions": [
+        "it's one of two shelves"
+      ],
+      "scene_feature": "The scene contains two shelves.",
+      "visual_query": [
+        "An image of the much taller shelf of the two"
+      ]
+    },
+    "parse_method": "api",
+    "confidence": 0.95
+  },
+  {
+    "query_idx": 231,
+    "scene_id": "scene0568_00",
+    "original_query": "the blue toddler chair that does not have a disney cars theme. it is right in front of the curtains.",
+    "object_id": "2",
+    "Before_parsed_object_name": "chair",
+    "easy_or_hard": "hard",
+    "dep_or_indep": "dep",
+    "step1_parsing": {
+      "target_class": "blue toddler chair",
+      "attributes": [
+        "it's blue",
+        "it's a toddler chair",
+        "it does not have a disney cars theme"
+      ],
+      "conditions": [
+        "it's right in front of the curtains"
+      ],
+      "scene_feature": "The scene contains a blue toddler chair positioned in front of curtains.",
+      "visual_query": [
+        "An image of a blue toddler chair without a disney cars theme right in front of the curtains"
+      ]
+    },
+    "parse_method": "api",
+    "confidence": 0.95
+  },
+  {
+    "query_idx": 232,
+    "scene_id": "scene0025_00",
+    "original_query": "Choose the smaller of the two windows. It is on the left if you face the windows.",
+    "object_id": "21",
+    "Before_parsed_object_name": "window",
+    "easy_or_hard": "easy",
+    "dep_or_indep": "dep",
+    "step1_parsing": {
+      "target_class": "smaller window",
+      "attributes": [
+        "it's smaller"
+      ],
+      "conditions": [
+        "it's one of two windows",
+        "it's on the left when facing the windows"
+      ],
+      "scene_feature": "The scene contains two windows.",
+      "visual_query": [
+        "An image of the smaller window on the left among two windows"
+      ]
+    },
+    "parse_method": "api",
+    "confidence": 0.95
+  },
+  {
+    "query_idx": 233,
+    "scene_id": "scene0704_00",
+    "original_query": "The top cabinet next to door",
+    "object_id": "14",
+    "Before_parsed_object_name": "cabinets",
+    "easy_or_hard": "hard",
+    "dep_or_indep": "indep",
+    "step1_parsing": {
+      "target_class": "top cabinet",
+      "attributes": [],
+      "conditions": [
+        "it's next to a door"
+      ],
+      "scene_feature": "The scene contains a top cabinet positioned next to a door.",
+      "visual_query": [
+        "An image of the top cabinet next to the door"
+      ]
+    },
+    "parse_method": "api",
+    "confidence": 0.95
+  },
+  {
+    "query_idx": 234,
+    "scene_id": "scene0474_00",
+    "original_query": "The tall narrow window next to the exit door.",
+    "object_id": "23",
+    "Before_parsed_object_name": "window",
+    "easy_or_hard": "easy",
+    "dep_or_indep": "indep",
+    "step1_parsing": {
+      "target_class": "tall narrow window",
+      "attributes": [
+        "it's tall",
+        "it's narrow"
+      ],
+      "conditions": [
+        "it's next to the exit door"
+      ],
+      "scene_feature": "The scene contains a tall narrow window positioned next to an exit door.",
+      "visual_query": [
+        "An image of a tall narrow window next to the exit door"
+      ]
+    },
+    "parse_method": "api",
+    "confidence": 0.95
+  },
+  {
+    "query_idx": 235,
+    "scene_id": "scene0329_00",
+    "original_query": "The blue trash can to the left of the grey trash can.",
+    "object_id": "14",
+    "Before_parsed_object_name": "trash can",
+    "easy_or_hard": "hard",
+    "dep_or_indep": "dep",
+    "step1_parsing": {
+      "target_class": "blue trash can",
+      "attributes": [
+        "it's blue"
+      ],
+      "conditions": [
+        "it's to the left of the grey trash can"
+      ],
+      "scene_feature": "The scene contains a blue trash can positioned to the left of a grey trash can.",
+      "visual_query": [
+        "An image of a blue trash can to the left of a grey trash can"
+      ]
+    },
+    "parse_method": "api",
+    "confidence": 0.95
+  },
+  {
+    "query_idx": 236,
+    "scene_id": "scene0011_00",
+    "original_query": "The trash can located next to the two doors leading out",
+    "object_id": "32",
+    "Before_parsed_object_name": "trash can",
+    "easy_or_hard": "easy",
+    "dep_or_indep": "indep",
+    "step1_parsing": {
+      "target_class": "trash can",
+      "attributes": [],
+      "conditions": [
+        "it's located next to the two doors leading out"
+      ],
+      "scene_feature": "The scene contains a trash can positioned next to two doors.",
+      "visual_query": [
+        "An image of a trash can located next to the two doors leading out"
+      ]
+    },
+    "parse_method": "api",
+    "confidence": 0.95
+  },
+  {
+    "query_idx": 237,
+    "scene_id": "scene0203_00",
+    "original_query": "The blue bag on top of the end table next to the couch.",
+    "object_id": "21",
+    "Before_parsed_object_name": "bag",
+    "easy_or_hard": "easy",
+    "dep_or_indep": "indep",
+    "step1_parsing": {
+      "target_class": "blue bag",
+      "attributes": [
+        "it's blue"
+      ],
+      "conditions": [
+        "it's on top of the end table",
+        "the end table is next to the couch"
+      ],
+      "scene_feature": "The scene contains a blue bag on an end table positioned next to a couch.",
+      "visual_query": [
+        "An image of a blue bag on top of the end table next to the couch"
+      ]
+    },
+    "parse_method": "api",
+    "confidence": 0.95
+  },
+  {
+    "query_idx": 238,
+    "scene_id": "scene0256_00",
+    "original_query": "there are three stacked white boxes, select the one on the top",
+    "object_id": "3",
+    "Before_parsed_object_name": "box",
+    "easy_or_hard": "hard",
+    "dep_or_indep": "indep",
+    "step1_parsing": {
+      "target_class": "white box",
+      "attributes": [
+        "it's white"
+      ],
+      "conditions": [
+        "it's on the top of three stacked boxes"
+      ],
+      "scene_feature": "The scene contains three stacked white boxes.",
+      "visual_query": [
+        "An image of the top white box among three stacked white boxes"
+      ]
+    },
+    "parse_method": "api",
+    "confidence": 0.95
+  },
+  {
+    "query_idx": 239,
+    "scene_id": "scene0231_00",
+    "original_query": "The trash can in front of piles of papers that are under a desk.",
+    "object_id": "31",
+    "Before_parsed_object_name": "trash can",
+    "easy_or_hard": "easy",
+    "dep_or_indep": "dep",
+    "step1_parsing": {
+      "target_class": "trash can",
+      "attributes": [],
+      "conditions": [
+        "it's in front of piles of papers",
+        "the piles of papers are under a desk"
+      ],
+      "scene_feature": "The scene contains piles of papers under a desk.",
+      "visual_query": [
+        "An image of a trash can in front of piles of papers under a desk"
+      ]
+    },
+    "parse_method": "api",
+    "confidence": 0.95
+  },
+  {
+    "query_idx": 240,
+    "scene_id": "scene0030_00",
+    "original_query": "it is the small bookshelf located between the two larger bookshelves",
+    "object_id": "68",
+    "Before_parsed_object_name": "bookshelf",
+    "easy_or_hard": "hard",
+    "dep_or_indep": "indep",
+    "step1_parsing": {
+      "target_class": "small bookshelf",
+      "attributes": [
+        "it's small"
+      ],
+      "conditions": [
+        "it's located between two larger bookshelves"
+      ],
+      "scene_feature": "The scene contains a small bookshelf positioned between two larger bookshelves.",
+      "visual_query": [
+        "An image of a small bookshelf located between two larger bookshelves"
+      ]
+    },
+    "parse_method": "api",
+    "confidence": 0.95
+  },
+  {
+    "query_idx": 241,
+    "scene_id": "scene0598_00",
+    "original_query": "If you are facing the monitors, select the mouse that goes with the computer on the left",
+    "object_id": "16",
+    "Before_parsed_object_name": "mouse",
+    "easy_or_hard": "easy",
+    "dep_or_indep": "dep",
+    "step1_parsing": {
+      "target_class": "mouse",
+      "attributes": [],
+      "conditions": [
+        "it goes with the computer on the left",
+        "you are facing the monitors"
+      ],
+      "scene_feature": "The scene contains monitors and computers.",
+      "visual_query": [
+        "An image of the mouse that goes with the computer on the left while facing the monitors"
+      ]
+    },
+    "parse_method": "api",
+    "confidence": 0.95
+  },
+  {
+    "query_idx": 242,
+    "scene_id": "scene0314_00",
+    "original_query": "Of the two chairs that are next to each other, choose the one in front of the monitor.",
+    "object_id": "7",
+    "Before_parsed_object_name": "office chair",
+    "easy_or_hard": "hard",
+    "dep_or_indep": "dep",
+    "step1_parsing": {
+      "target_class": "chair",
+      "attributes": [],
+      "conditions": [
+        "it's one of two chairs that are next to each other",
+        "it's in front of the monitor"
+      ],
+      "scene_feature": "The scene contains two chairs positioned next to each other, with a monitor present.",
+      "visual_query": [
+        "An image of the chair in front of the monitor among two chairs next to each other"
+      ]
+    },
+    "parse_method": "api",
+    "confidence": 0.95
+  },
+  {
+    "query_idx": 243,
+    "scene_id": "scene0704_00",
+    "original_query": "Wall mounted cabinet, the one that's not above printer",
+    "object_id": "15",
+    "Before_parsed_object_name": "cabinets",
+    "easy_or_hard": "hard",
+    "dep_or_indep": "indep",
+    "step1_parsing": {
+      "target_class": "wall mounted cabinet",
+      "attributes": [
+        "it's wall mounted"
+      ],
+      "conditions": [
+        "it's not above printer"
+      ],
+      "scene_feature": "The scene contains a wall mounted cabinet that is not above a printer.",
+      "visual_query": [
+        "An image of a wall mounted cabinet not above a printer"
+      ]
+    },
+    "parse_method": "api",
+    "confidence": 0.95
+  },
+  {
+    "query_idx": 244,
+    "scene_id": "scene0025_00",
+    "original_query": "Facing the windows, the window to the left.",
+    "object_id": "21",
+    "Before_parsed_object_name": "window",
+    "easy_or_hard": "easy",
+    "dep_or_indep": "dep",
+    "step1_parsing": {
+      "target_class": "window",
+      "attributes": [],
+      "conditions": [
+        "it's facing the windows",
+        "it's the window to the left"
+      ],
+      "scene_feature": "The scene contains windows.",
+      "visual_query": [
+        "An image of the left window facing the windows"
+      ]
+    },
+    "parse_method": "api",
+    "confidence": 0.95
+  },
+  {
+    "query_idx": 245,
+    "scene_id": "scene0432_00",
+    "original_query": "It is the chair with the towel hanging behind it.",
+    "object_id": "2",
+    "Before_parsed_object_name": "sofa chair",
+    "easy_or_hard": "easy",
+    "dep_or_indep": "dep",
+    "step1_parsing": {
+      "target_class": "chair",
+      "attributes": [],
+      "conditions": [
+        "it has a towel hanging behind it"
+      ],
+      "scene_feature": "The scene contains a chair with a towel hanging behind it.",
+      "visual_query": [
+        "An image of a chair with a towel hanging behind it"
+      ]
+    },
+    "parse_method": "api",
+    "confidence": 0.95
+  },
+  {
+    "query_idx": 246,
+    "scene_id": "scene0246_00",
+    "original_query": "The light in the middle of the room on the ceiling",
+    "object_id": "2",
+    "Before_parsed_object_name": "light",
+    "easy_or_hard": "easy",
+    "dep_or_indep": "indep",
+    "step1_parsing": {
+      "target_class": "light",
+      "attributes": [],
+      "conditions": [
+        "it's in the middle of the room",
+        "it's on the ceiling"
+      ],
+      "scene_feature": "The scene contains a light on the ceiling in the middle of the room.",
+      "visual_query": [
+        "An image of a light in the middle of the room on the ceiling"
+      ]
+    },
+    "parse_method": "api",
+    "confidence": 0.95
+  },
+  {
+    "query_idx": 247,
+    "scene_id": "scene0696_00",
+    "original_query": "When facing the monitors, it's the monitor on the left.",
+    "object_id": "4",
+    "Before_parsed_object_name": "monitor",
+    "easy_or_hard": "easy",
+    "dep_or_indep": "dep",
+    "step1_parsing": {
+      "target_class": "monitor",
+      "attributes": [],
+      "conditions": [
+        "it's on the left when facing the monitors"
+      ],
+      "scene_feature": "The scene contains monitors arranged in a row.",
+      "visual_query": [
+        "An image of the monitor on the left when facing the monitors"
+      ]
+    },
+    "parse_method": "api",
+    "confidence": 0.95
+  },
+  {
+    "query_idx": 248,
+    "scene_id": "scene0500_00",
+    "original_query": "The window in the back of the room (assuming the blackboard is the front). Directly across the room from the board",
+    "object_id": "28",
+    "Before_parsed_object_name": "window",
+    "easy_or_hard": "hard",
+    "dep_or_indep": "dep",
+    "step1_parsing": {
+      "target_class": "window",
+      "attributes": [],
+      "conditions": [
+        "it's in the back of the room",
+        "it's directly across the room from the board"
+      ],
+      "scene_feature": "The scene contains a window in the back of the room and a board at the front.",
+      "visual_query": [
+        "An image of a window in the back of the room directly across from the board"
+      ]
+    },
+    "parse_method": "api",
+    "confidence": 0.95
+  },
+  {
+    "query_idx": 249,
+    "scene_id": "scene0645_00",
+    "original_query": "the curtain on the left, behind the armchair and lamp",
+    "object_id": "40",
+    "Before_parsed_object_name": "curtain",
+    "easy_or_hard": "hard",
+    "dep_or_indep": "dep",
+    "step1_parsing": {
+      "target_class": "curtain",
+      "attributes": [],
+      "conditions": [
+        "it's on the left",
+        "it's behind the armchair and lamp"
+      ],
+      "scene_feature": "The scene contains a curtain positioned on the left behind an armchair and a lamp.",
+      "visual_query": [
+        "An image of the curtain on the left behind the armchair and lamp"
+      ]
+    },
+    "parse_method": "api",
+    "confidence": 0.95
+  }
+]
